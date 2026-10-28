@@ -38,16 +38,13 @@ con su dueño.
 Necesitas una copia que coincida con Redump: *Laplace no Ma (Japan)*, [disco 37167](http://redump.org/disc/37167/).
 El parche solo cambia la pista 2 (datos).
 
-El .zip trae dos parches .xdelta:
-
-| Tu copia | Parche | Archivo de origen (SHA-1) |
+| Archivo de origen | CRC32 | SHA-1 |
 |---|---|---|
-| Redump, un .bin por pista | `(Track 02) [...].xdelta` | `Laplace no Ma (Japan) (Track 02).bin` — `f91e497825d0ac8583bbf232e5050c7af699bb8c` |
-| Un solo .bin (por ejemplo, extraído de un .chd con `chdman extractcd`) | `[chdman bin] [...].xdelta` | el .bin único — `ffc85e8409f353e6cb71e0c6826b4fe65029282d` |
+| `Laplace no Ma (Japan) (Track 02).bin` | `f909ecc2` | `f91e497825d0ac8583bbf232e5050c7af699bb8c` |
 
 1. Aplica el parche con xdelta UI, Delta Patcher, [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o
    `xdelta3 -d -s original.bin parche.xdelta nuevo.bin`.
-2. Pon al archivo nuevo el nombre que espera el .cue.
+2. Sustituye el archivo de la pista 2 por el nuevo, con el mismo nombre.
 
 El juego necesita la System Card 3.0. El archivo `LEEME.txt` del .zip tiene las instrucciones completas y las sumas de control.
 
