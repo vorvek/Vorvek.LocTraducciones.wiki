@@ -57,9 +57,63 @@ El juego necesita la System Card 3.0. El archivo `LEEME.txt` del .zip tiene las 
   Detective (Vigor 8), Periodista (Análisis 7 y Percepción 7), Científico (Análisis 8 y Voluntad 6),
   Diletante (Análisis, Voluntad y Percepción 5) o Médium (Voluntad 6 y Percepción 8).
 
-## Notas
+## Spoiler: la fecha de nacimiento y las características iniciales
 
-- Algunos nombres del personal en los créditos son lecturas probables de los kanji.
+<details>
+<summary>Mostrar (detalles internos del juego)</summary>
+
+La fecha de nacimiento decide el **signo del zodiaco** del personaje, y cada signo da unas características base fijas.
+Después el juego suma ajustes según las **letras del nombre** y el **sexo**. Nada de esto es aleatorio: con el mismo
+nombre, sexo y fecha salen siempre los mismos valores. Solo los **puntos extra** son aleatorios.
+El juego no muestra el signo en ningún sitio; los nombres de los signos son nuestra interpretación de las fechas.
+
+### Características base por signo
+
+| Signo | Fechas | Vigor | Análisis | Voluntad | Percepción | Carisma | Suerte |
+|---|---|---|---|---|---|---|---|
+| Capricornio | 22 dic – 20 ene | 2 | 5 | 5 | 3 | 4 | 2 |
+| Acuario | 21 ene – 19 feb | 3 | 5 | 3 | 5 | 3 | 2 |
+| Piscis | 20 feb – 20 mar | 3 | 4 | 2 | 5 | 4 | 3 |
+| Aries | 21 mar – 20 abr | 4 | 3 | 5 | 2 | 4 | 3 |
+| Tauro | 21 abr – 21 may | 4 | 4 | 3 | 4 | 3 | 3 |
+| Géminis | 22 may – 21 jun | 3 | 5 | 2 | 3 | 5 | 4 |
+| Cáncer | 22 jun – 22 jul | 3 | 5 | 2 | 4 | 4 | 3 |
+| Leo | 23 jul – 23 ago | 6 | 3 | 5 | 2 | 2 | 2 |
+| Virgo | 24 ago – 23 sep | 2 | 4 | 3 | 5 | 4 | 3 |
+| Libra | 24 sep – 23 oct | 4 | 3 | 3 | 3 | 4 | 4 |
+| Escorpio | 24 oct – 22 nov | 4 | 4 | 3 | 4 | 4 | 2 |
+| Sagitario | 23 nov – 21 dic | 5 | 3 | 4 | 2 | 4 | 3 |
+
+### Ajuste por el nombre
+
+El nombre tiene 7 posiciones, y las vacías también cuentan. Cada posición suma lo siguiente (ninguna característica baja de 0):
+
+| Letras | Efecto |
+|---|---|
+| a i q y · F N V · 7 · ü Ü | Voluntad +1, Suerte +1 |
+| b j r z · G O W · 0 8 · Á · **posición vacía** | Carisma +1 |
+| c k s · H P X · 1 9 · á | Análisis +1 |
+| d l t · A I Q Y · 2 · é É | Vigor +1, Voluntad −1 |
+| e m u · B J R Z · 3 · í Í | Voluntad +1, Carisma −1, Suerte −1 |
+| f n v · C K S · 4 · ó Ó | Percepción +1, Carisma +1 |
+| g o w · D L T · 5 · ú Ú | Vigor −1, Análisis +1 |
+| h p x · E M U · 6 · ñ Ñ | Vigor +1 |
+
+Un nombre corto gana carisma: cada posición vacía da Carisma +1.
+
+### Ajuste por el sexo
+
+- Varón: Vigor +1.
+- Mujer: Percepción +1.
+- Al final, ninguna característica queda en 0 (sube a 1).
+
+### Puntos extra
+
+Aleatorios: entre 5 y 9 (tres de cada cuatro veces) o entre 5 y 14 (una de cada cuatro). No dependen de la fecha.
+
+Comprobado en el emulador con dos personajes de prueba; no hemos encontrado otros usos de la fecha en el juego.
+
+</details>
 
 ![Final](images/laplace-voice-end.png)
 
