@@ -57,7 +57,7 @@ El juego necesita la System Card 3.0. El archivo `LEEME.txt` del .zip tiene las 
   Detective (Vigor 8), Periodista (Análisis 7 y Percepción 7), Científico (Análisis 8 y Voluntad 6),
   Diletante (Análisis, Voluntad y Percepción 5) o Médium (Voluntad 6 y Percepción 8).
 
-## Problemas conocidos
+## Notas
 
 - Algunos nombres del personal en los créditos son lecturas probables de los kanji.
 
