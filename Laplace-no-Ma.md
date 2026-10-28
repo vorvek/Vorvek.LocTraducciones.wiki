@@ -48,18 +48,17 @@ El .zip trae dos parches .xdelta:
 1. Aplica el parche con xdelta UI, Delta Patcher, [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o
    `xdelta3 -d -s original.bin parche.xdelta nuevo.bin`.
 2. Pon al archivo nuevo el nombre que espera el .cue.
-3. Opcional, para MiSTer u otros emuladores: `chdman createcd -i juego.cue -o juego.chd`.
 
 El juego necesita la System Card 3.0. El archivo `LEEME.txt` del .zip tiene las instrucciones completas y las sumas de control.
 
-## Notas
+## ¡Esto apesta! ¡No me deja crear un personaje!
 
-- Las partidas guardadas de la versión japonesa funcionan, pero los nombres escritos en kana se ven como letras.
 - En la pantalla de estadísticas, el botón OK solo se activa si las estadísticas permiten al menos una clase:
   Detective (Vigor 8), Periodista (Análisis 7 y Percepción 7), Científico (Análisis 8 y Voluntad 6),
-  Diletante (Análisis, Voluntad y Percepción 5) o Médium (Voluntad 6 y Percepción 8). Es una regla del juego original.
+  Diletante (Análisis, Voluntad y Percepción 5) o Médium (Voluntad 6 y Percepción 8).
 
 ## Problemas conocidos
+
 - Algunos nombres del personal en los créditos son lecturas probables de los kanji.
 
 ![Final](images/laplace-voice-end.png)
