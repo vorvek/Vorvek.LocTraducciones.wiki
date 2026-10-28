@@ -17,17 +17,14 @@ criaturas de los mitos de Cthulhu.
 - **HuCard ampliada a 4 Mbit:** el texto en español ocupa más que el japonés; el diálogo y los mensajes de
   sistema van en bancos nuevos y se vuelven a comprimir con el mismo método Huffman del original.
 - **Fuente nueva:** minúsculas, acentos, ñ, ¿, ¡, « » y puntos suspensivos en la fuente de 8x8; letras dobles
-  (dos letras estrechas en una casilla) para que los nombres completos quepan en sus campos.
+  (dos letras estrechas en una casilla) para que más palabras completas quepan en sus campos originales.
 - **Ventanas de texto:** los mensajes largos continúan en la línea siguiente y la ventana hace una pausa con
-  el indicador ▼ cuando se llena. Ninguna línea toca el borde derecho de la ventana.
+  el indicador ▼ cuando se llena.
 - **Menús rediseñados:** ventanas más anchas con palabras completas, y un cursor que cubre la palabra entera.
-  El menú de combate usa letras estrechas.
-- **Mensajes de combate** reordenados para que suenen naturales en español ("Rime: Mion lanzado.").
-- **Tratamiento:** los humanos hablan de vos (vuestro, os), como en el castellano clásico; los monstruos y
-  demonios tutean.
+  El menú de combate usa fuentes estrechas.
+- **Mensajes de combate** reordenados para que suenen algo más naturales en español ("Rime: Mion lanzado.").
+- **Tratamiento:** los humanos hablan de vos (vuestro, os), para mantener el tono de la versión original.
 - **Pantallas de nombre y de contraseña** con letras latinas.
-- **Título:** menú "Nueva partida / Continuar" y un recuadro con el crédito de la traducción antes de la
-  introducción. El logotipo se mantiene como en el original. En el juego, la espada se llama Nigromante.
 
 ![Pantalla de título](images/necromancer-titulo.png)
 ![Pantalla de nombre](images/necromancer-nombre.png)
@@ -54,13 +51,10 @@ El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 ## Notas
 
 - El nombre del protagonista ocupa cuatro casillas como máximo, igual que en el original. Es un límite del
-  sistema de contraseñas: la palabra de despertar guarda el nombre, y con una quinta casilla la contraseña más
+  sistema de contraseñas: la "palabra de despertar" guarda el nombre, y con una quinta casilla la contraseña más
   larga ya no cabría en las 64 casillas de la pantalla. Para compensarlo, la pantalla de nombre ofrece letras
   dobles (dos letras estrechas en una casilla), así que el nombre puede tener hasta ocho letras: «Arturo» cabe
   como Ar-t-u-ro. En la pantalla de contraseña, la mitad derecha va en verde para que las letras dobles no se
   confundan con las normales.
-
-## Problemas conocidos
-
-- No se ha probado una partida completa de principio a fin. Las pruebas cubren el principio del juego:
-  pueblos, tiendas, posada, combates, palabras de despertar y elección de compañeros.
+- En la tabla de personajes del grupo la entrada 0 es クトゥル (Cthulhu). No hay ningún personaje llamado así en 
+  el juego, así que probablemente haga referencia al personaje protagonista.
