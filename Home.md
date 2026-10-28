@@ -1,1 +1,11 @@
-Welcome to the VorvelocTraducciones wiki!
+# Vorveloc Traducciones
+
+Parches y traducciones al español para juegos clásicos.
+
+## Proyectos
+
+| Juego | Sistema | Estado | Página |
+|---|---|---|---|
+| Laplace no Ma | PC Engine CD | Traducción completa (beta) | [Laplace no Ma](Laplace-no-Ma) |
+
+Los parches están en las carpetas del repositorio y en la sección de *Releases*. No incluyen el juego: necesitas tu propia copia.
