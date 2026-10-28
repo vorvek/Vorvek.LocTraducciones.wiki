@@ -35,8 +35,7 @@ por qué.
 ## Cómo aplicar el parche
 
 Necesitas una copia que coincida con Redump: *Germs: Nerawareta Machi*, SLPS-02107, [disco 45725](http://redump.org/disc/45725/).
-El disco tiene una sola pista, así que el mismo parche sirve para la copia de Redump y para el .bin que se obtiene de un
-.chd con `chdman extractcd`.
+El disco tiene una sola pista de datos.
 
 | Archivo de origen | CRC32 | SHA-1 |
 |---|---|---|
