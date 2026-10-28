@@ -29,6 +29,7 @@ criaturas de los mitos de Cthulhu.
 ![Pantalla de título](images/necromancer-titulo.png)
 ![Pantalla de nombre](images/necromancer-nombre.png)
 ![Menú de órdenes](images/necromancer-menu.png)
+![Combate](images/necromancer-combate.png)
 ![Mensaje de sistema](images/necromancer-mensaje.png)
 ![Estado](images/necromancer-estado.png)
 
