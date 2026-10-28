@@ -60,9 +60,6 @@ El juego necesita la System Card 3.0. El archivo `LEEME.txt` del .zip tiene las 
   Diletante (Análisis, Voluntad y Percepción 5) o Médium (Voluntad 6 y Percepción 8). Es una regla del juego original.
 
 ## Problemas conocidos
-
-- Falta una partida completa de principio a fin.
-- La sincronización de los subtítulos de las escenas narradas no se ha comprobado en hardware real ni en MiSTer.
 - Algunos nombres del personal en los créditos son lecturas probables de los kanji.
 
 ![Final](images/laplace-voice-end.png)
