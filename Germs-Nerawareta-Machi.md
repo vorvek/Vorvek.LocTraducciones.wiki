@@ -45,7 +45,6 @@ El disco tiene una sola pista, así que el mismo parche sirve para la copia de R
 1. Aplica el parche con xdelta UI, Delta Patcher, [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o
    `xdelta3 -d -s original.bin parche.xdelta nuevo.bin`.
 2. Pon al archivo nuevo el nombre que espera el .cue.
-3. Si juegas en MiSTer o prefieres un .chd: `chdman createcd -i juego.cue -o juego.chd`.
 
 El archivo nuevo es algo más grande que el original. El archivo `LEEME.txt` del .zip tiene las instrucciones completas y
 las sumas de control.
