@@ -64,7 +64,3 @@ tiene las instrucciones completas.
 - El juego necesita memoria expandida (EMS) con marco de página: EMM386, JEMMEX o similar.
 - El español ocupa el lugar del francés. Para jugar en inglés: `LEGACY -english`.
 - La protección por manual de esta edición acepta cualquier respuesta: pulsa INTRO.
-
-## Problemas conocidos
-
-- No se ha probado una partida completa de principio a fin.
