@@ -4,9 +4,9 @@
 protagonista hereda la mansión Winthrop y descubre que la casa guarda una puerta a otros planos y un culto que
 quiere abrirla.
 
-- **Versión:** 1.0
+- **Versión:** 1.1
 - **Estado:** traducción completa y parche de compatibilidad
-- **Descarga:** [The-Legacy-DOS-T-Es-v1.0.zip](https://github.com/vorvek/VorvelocTraducciones/raw/main/the-legacy-dos/The-Legacy-DOS-T-Es-v1.0.zip)
+- **Descarga:** [The-Legacy-DOS-T-Es-v1.1.zip](https://github.com/vorvek/VorvelocTraducciones/raw/main/the-legacy-dos/The-Legacy-DOS-T-Es-v1.1.zip)
 
 ![Menú principal](images/legacy-menu.png)
 
@@ -28,6 +28,8 @@ quiere abrirla.
   Blaster y el juego se colgaba con el primer relámpago. INSTALL ya la guarda bien y toma la dirección, la IRQ
   y el DMA de la variable BLASTER; el parche también repara un LEGACY.CFG que ya tenga el error.
 - **Fallo del juego original corregido:** algunos mensajes podían dañar la memoria y colgar el juego.
+- **Letras acentuadas:** el juego original medía mal su anchura y cortaba algunas líneas de la ventana de
+  mensajes; ahora se miden bien.
 - **Parcheador para DOS:** el parche se aplica desde el propio DOS, guarda los archivos originales y se puede
   deshacer.
 
