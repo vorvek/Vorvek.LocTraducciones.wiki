@@ -4,9 +4,9 @@
 Un grupo de investigadores entra en la mansión Weathertop, en el pueblo de Newcam, para descubrir qué ocurrió
 con su dueño.
 
-- **Versión:** 0.9 (beta)
+- **Versión:** 1.0
 - **Estado:** traducción completa
-- **Descarga:** [Laplace-no-Ma-PCE-T-Es-v0.9.zip](https://github.com/vorvek/VorvelocTraducciones/raw/main/laplace-no-ma-pce/Laplace-no-Ma-PCE-T-Es-v0.9.zip)
+- **Descarga:** [Laplace-no-Ma-PCE-T-Es-v1.0.zip](https://github.com/vorvek/VorvelocTraducciones/raw/main/laplace-no-ma-pce/Laplace-no-Ma-PCE-T-Es-v1.0.zip)
 
 ![Subtítulos en la llegada a Newcam](images/laplace-voice-caption-gap.png)
 
