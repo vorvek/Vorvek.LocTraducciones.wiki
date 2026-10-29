@@ -11,22 +11,22 @@ historia recorre tres etapas: Medvekia, Calstatt y Londres.
 
 ![Pantalla de título](images/vampir-titulo.png)
 
-## Qué se hizo
+## Qué incluye
 
-- **Traducción de todo el texto:** diálogos de las tres etapas, elecciones, prólogos, introducción, final, avisos,
-  mensajes del sistema y menús.
-- **Fuente nueva de ancho variable:** el juego original escribe cada carácter en una casilla fija y no tiene acentos.
-  La traducción usa una fuente dibujada a mano con acentos, ñ, ¿, ¡ y « ». El motor de texto se ha modificado para
-  que cada línea use todo el ancho del cuadro de diálogo y para que la paginación no corte las frases.
-- **Nombres latinos:** los rótulos de los retratos, las fichas, las listas y el registro de combate muestran los
-  nombres en letras latinas. La pantalla de nombre tiene letras latinas, acentos y ñ.
-- **Fichas de los habitantes:** las ocupaciones de los 208 habitantes están en español, en masculino o femenino.
-- **Gráficos redibujados:** anillos de órdenes (con una placa del tamaño de cada palabra), botones de estadísticas y
-  de opciones, carteles de destino, rótulos de los habitantes, carteles de tiendas, títulos de los menús y el
-  subtítulo «La leyenda del vampiro».
-- **Tarjeta de memoria:** pantallas de guardar y cargar, y título de la partida guardada en español.
-- **Un defecto menos:** corrige una línea que parpadea en los retratos de la izquierda con algunos emuladores. El
-  defecto está en el juego original.
+- **Todo el texto del juego:** diálogos de las tres etapas (Medvekia, Calstatt y Londres), elecciones, prólogos,
+  introducción, final, avisos, mensajes del sistema y menús.
+- **Fuente nueva de ancho variable** con acentos, ñ, ¿, ¡ y « ». Las líneas de diálogo usan todo el ancho del cuadro
+  de texto.
+- **Nombres de los personajes en grafía latina:** rótulos de los retratos, fichas, listas y registro de combate.
+- **Pantalla de nombre** con letras latinas, acentos y ñ (hasta 8 letras).
+- **Ocupaciones** de los 208 habitantes en las fichas de estado.
+- **Gráficos redibujados en español:** anillos de órdenes, botones de estadísticas y de opciones, carteles de destino
+  («Rumbo a Medvekia»…), rótulos de los habitantes, carteles de tiendas, títulos de los menús y el subtítulo
+  «La leyenda del vampiro».
+- **Tarjeta de memoria:** pantallas de guardar y cargar, y título de la partida guardada.
+- **Corrige un defecto del juego original:** una línea que parpadea en los retratos de la izquierda durante las
+  conversaciones en algunos emuladores, debido a una diferencia de tamaño entre la textura en el disco y el espacio
+  que ocupa.
 
 ![Introducción](images/vampir-intro.png)
 ![Diálogo](images/vampir-dialogo.png)
@@ -38,7 +38,8 @@ historia recorre tres etapas: Medvekia, Calstatt y Londres.
 ## Cómo aplicar el parche
 
 Necesitas una copia que coincida con Redump: *Vampir: Kyuuketsuki Densetsu*, SLPS-01932,
-[disco 35391](http://redump.org/disc/35391/). El disco tiene dos pistas; el parche solo cambia la pista 1.
+[disco 35391](http://redump.org/disc/35391/). El disco tiene dos pistas. El parche solo cambia la pista 1; la pista 2
+se queda como está.
 
 | Archivo de origen | CRC32 | SHA-1 |
 |---|---|---|
@@ -46,23 +47,22 @@ Necesitas una copia que coincida con Redump: *Vampir: Kyuuketsuki Densetsu*, SLP
 
 1. Aplica el parche a la pista 1 con xdelta UI, Delta Patcher, [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
    o `xdelta3 -d -s original.bin parche.xdelta nuevo.bin`.
-2. Pon al archivo nuevo el nombre que espera el .cue. La pista 2 y el .cue no cambian.
+2. Pon al archivo nuevo el nombre que indica el .cue (o edita la primera línea FILE del .cue).
+3. Deja la pista 2 y el .cue como están.
 
 El archivo `LEEME.txt` del .zip tiene las instrucciones completas y las sumas de control.
 
 ## Notas de traducción
 
-- **Christof:** la pantalla de nombre admite 8 letras y «Christopher» tiene 11. El nombre por defecto es Christof, la
-  forma alemana del nombre, que encaja con la Europa central del juego. El otro protagonista se llama Duran.
-- **Tratamientos:** el japonés del juego marca mucho el registro de cada personaje. En español, los nobles y el trato
-  a la antigua usan *vos* y *vosotros*; el resto de personajes usa *usted* o *tú*, según la cortesía del original. Los
-  siervos se dirigen a su señor de *vos*.
-- **Dhampiro y nosferatu:** ダンピール se traduce como «dhampiro» (dhampira, dhampiros). ノスフェラトゥ se queda
-  como «nosferatu».
+- **Christof:** el personaje se llama originalmente Christopher (クリストファ), pero romanizado no cabe en los 8
+  caracteres que la entrada de nombre proporciona.
+- **Tratamientos:** el japonés del juego distingue mucho el registro de cada personaje. En español, los nobles y el
+  trato a la antigua usan *vos* y *vosotros*; el resto de personajes usa *usted* o *tú*, según la cortesía del
+  original. Los siervos se dirigen a su señor de *vos*.
+- **Dhampiro y nosferatu:** ダンピール (danpīru) se traduce como «dhampiro» (dhampira, dhampiros). ノスフェラトゥ
+  (nosuferato~u) se queda como «nosferatu».
 - **Lugares:** los nombres siguen la grafía del propio juego: Medvekia y Calstatt. En el texto, London es Londres.
-- **Mapa:** el mapa de Europa del viaje se mantiene en inglés, como el mapa que llevaría el personaje.
-- **«Buen día»:** se mantiene a propósito como saludo de época.
-- **Lo que se conserva del original:** los créditos en inglés de la película de introducción y el logotipo del título.
+- **Mapa:** el mapa de Europa del viaje se mantiene en inglés, como en el juego original.
 - **Carteles:** dos carteles de tiendas se mantienen en su idioma original (uno en alemán en Calstatt y uno en inglés
   en Londres), porque su dibujo continúa en otra textura que no se ha podido emparejar.
 - **Tarjeta de memoria:** el título de la partida usa mayúsculas sin acentos, porque la fuente de la consola no tiene
