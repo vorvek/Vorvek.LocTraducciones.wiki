@@ -6,10 +6,10 @@ Parches y traducciones al español para juegos clásicos.
 
 | Juego | Sistema | Estado | Página |
 |---|---|---|---|
-| Laplace no Ma | PC Engine CD | Traducción completa | [Laplace no Ma](Laplace-no-Ma) |
-| Germs: Nerawareta Machi | PlayStation | Traducción completa | [Germs: Nerawareta Machi](Germs-Nerawareta-Machi) |
-| Jaseiken Necromancer | PC Engine | Traducción completa | [Jaseiken Necromancer](Jaseiken-Necromancer) |
-| The Legacy: Realm of Terror | MS-DOS | Traducción completa | [The Legacy: Realm of Terror](The-Legacy) |
-| Vampir: Kyuuketsuki Densetsu | PlayStation | Traducción completa | [Vampir: Kyuuketsuki Densetsu](Vampir-Kyuuketsuki-Densetsu) |
+| Laplace no Ma<br><i>El Demonio de Laplace</i> | PC Engine CD | Traducción completa | [Laplace no Ma](Laplace-no-Ma) |
+| Germs: Nerawareta Machi<br><i>Germs: La ciudad señalada</i> | PlayStation | Traducción completa | [Germs: Nerawareta Machi](Germs-Nerawareta-Machi) |
+| Jaseiken Necromancer<br><i>Nigromante: La Espada Maldita</i> | PC Engine | Traducción completa | [Jaseiken Necromancer](Jaseiken-Necromancer) |
+| The Legacy: Realm of Terror<br><i>El Legado: Reino de Terror</i> | MS-DOS | Traducción completa | [The Legacy: Realm of Terror](The-Legacy) |
+| Vampir: Kyuuketsuki Densetsu<br><i>Vampir: La leyenda del vampiro</i> | PlayStation | Traducción completa | [Vampir: Kyuuketsuki Densetsu](Vampir-Kyuuketsuki-Densetsu) |
 
 Los parches están en las carpetas del repositorio y en la sección de *Releases*. No incluyen el juego: necesitas tu propia copia.
