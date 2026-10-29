@@ -56,11 +56,12 @@ El archivo `LEEME.txt` del .zip tiene las instrucciones completas y las sumas de
 
 - **Christof:** el personaje se llama originalmente Christopher (クリストファ, Kurisutofa), pero romanizado no cabe en los 8
   caracteres que la entrada de nombre proporciona.
+- **Duran:** el otro protagonista se llama デュラン (Dyuran). Se escribe sin tilde, pero se pronuncia «Durán».
 - **Tratamientos:** el japonés del juego distingue mucho el registro de cada personaje. En español, los nobles y el
   trato a la antigua usan *vos* y *vosotros*; el resto de personajes usa *usted* o *tú*, según la cortesía del
   original. Los siervos se dirigen a su señor de *vos*.
 - **Dhampiro y nosferatu:** ダンピール (danpīru) se traduce como «dhampiro» (dhampira, dhampiros). ノスフェラトゥ
-  (nosuferato~u) se queda como «nosferatu».
+  (nosuferatu) se queda como «nosferatu».
 - **Lugares:** los nombres siguen la grafía del propio juego: Medvekia y Calstatt. En el texto, London es Londres.
 - **Mapa:** el mapa de Europa del viaje se mantiene en inglés, como en el juego original.
 - **Carteles:** dos carteles de tiendas se mantienen en su idioma original (uno en alemán en Calstatt y uno en inglés
