@@ -5,6 +5,7 @@ eres un vampiro. De día te haces pasar por humano y averiguas lo que pasa en la
 los habitantes, los conviertes en tus siervos y te enfrentas a otro vampiro que quiere dominar la misma ciudad. La
 historia recorre tres etapas: Medvekia, Calstatt y Londres.
 
+- **Título en español:** *Vampir: La Leyenda del Vampiro*
 - **Versión:** 1.0
 - **Estado:** traducción completa
 - **Descarga:** [Vampir-Kyuuketsuki-Densetsu-PS1-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/vampir-kyuuketsuki-densetsu-ps1/Vampir-Kyuuketsuki-Densetsu-PS1-T-Es-v1.0.zip)

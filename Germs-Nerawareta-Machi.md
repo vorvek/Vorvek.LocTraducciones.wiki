@@ -5,6 +5,7 @@ Eres reportero de un periódico regional y has vuelto a la «Ciudad» en la que 
 una noche de trabajo en la oficina, empiezan los incidentes: la gente de la ciudad cambia, y tú tienes que averiguar
 por qué.
 
+- **Título en español:** *Germs: La Ciudad Señalada*
 - **Versión:** 1.0
 - **Estado:** traducción completa
 - **Descarga:** [Germs-Nerawareta-Machi-PS1-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/germs-nerawareta-machi-ps1/Germs-Nerawareta-Machi-PS1-T-Es-v1.0.zip)

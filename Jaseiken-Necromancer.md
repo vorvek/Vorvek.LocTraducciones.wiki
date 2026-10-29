@@ -4,6 +4,7 @@
 Un héroe y sus compañeros buscan la espada Nigromante para enfrentarse al rey demonio, en un mundo lleno de
 criaturas de los mitos de Cthulhu.
 
+- **Título en español:** *Nigromante: La Espada Maldita*
 - **Versión:** 1.0
 - **Estado:** traducción completa
 - **Descarga:** [Jaseiken-Necromancer-PCE-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/jaseiken-necromancer-pce/Jaseiken-Necromancer-PCE-T-Es-v1.0.zip)

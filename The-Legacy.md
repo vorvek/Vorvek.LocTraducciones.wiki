@@ -4,6 +4,7 @@
 protagonista hereda la mansión Winthrop y descubre que la casa guarda una puerta a otros planos y un culto que
 quiere abrirla.
 
+- **Título en español:** *El Legado: Reino del Terror*
 - **Versión:** 1.1
 - **Estado:** traducción completa y parche de compatibilidad
 - **Descarga:** [The-Legacy-DOS-T-Es-v1.1.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/the-legacy-dos/The-Legacy-DOS-T-Es-v1.1.zip)
