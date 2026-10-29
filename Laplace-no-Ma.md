@@ -4,7 +4,7 @@
 Un grupo de investigadores entra en la mansión Weathertop, en el pueblo de Newcam, para descubrir qué ocurrió
 con su dueño.
 
-- **Título en español:** *El Demonio de Laplace*
+- **Título en español:** *El demonio de Laplace*
 - **Versión:** 1.0
 - **Estado:** traducción completa
 - **Descarga:** [Laplace-no-Ma-PCE-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/laplace-no-ma-pce/Laplace-no-Ma-PCE-T-Es-v1.0.zip)
