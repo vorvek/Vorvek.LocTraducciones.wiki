@@ -1,4 +1,4 @@
-# Vampir: Kyuuketsuki Densetsu (PlayStation)
+# Vampir: Kyuuketsuki Densetsu (PlayStation) / Vampir: La Leyenda del Vampiro
 
 *Vampir: Kyuuketsuki Densetsu* (ヴァンピール 吸血鬼伝説, Artdink, 1999) es un juego de estrategia y aventura en el que
 eres un vampiro. De día te haces pasar por humano y averiguas lo que pasa en la ciudad; de noche bebes la sangre de
