@@ -7,7 +7,7 @@ historia recorre tres etapas: Medvekia, Calstatt y Londres.
 
 - **Versión:** 1.0
 - **Estado:** traducción completa
-- **Descarga:** [Vampir-Kyuuketsuki-Densetsu-PS1-T-Es-v1.0.zip](https://github.com/vorvek/VorvelocTraducciones/raw/main/vampir-kyuuketsuki-densetsu-ps1/Vampir-Kyuuketsuki-Densetsu-PS1-T-Es-v1.0.zip)
+- **Descarga:** [Vampir-Kyuuketsuki-Densetsu-PS1-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/vampir-kyuuketsuki-densetsu-ps1/Vampir-Kyuuketsuki-Densetsu-PS1-T-Es-v1.0.zip)
 
 ![Pantalla de título](images/vampir-pantalla-titulo.png)
 
@@ -72,4 +72,4 @@ El archivo `LEEME.txt` del .zip tiene las instrucciones completas y las sumas de
 
 ## Créditos
 
-Traducción y programación: Vorveloc Traducciones.
+Traducción y programación: Vorvek.Loc Traducciones.

@@ -7,7 +7,7 @@ por qué.
 
 - **Versión:** 1.0
 - **Estado:** traducción completa
-- **Descarga:** [Germs-Nerawareta-Machi-PS1-T-Es-v1.0.zip](https://github.com/vorvek/VorvelocTraducciones/raw/main/germs-nerawareta-machi-ps1/Germs-Nerawareta-Machi-PS1-T-Es-v1.0.zip)
+- **Descarga:** [Germs-Nerawareta-Machi-PS1-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/germs-nerawareta-machi-ps1/Germs-Nerawareta-Machi-PS1-T-Es-v1.0.zip)
 
 ![Pantalla de título](images/germs-titulo.png)
 
@@ -56,4 +56,4 @@ las sumas de control.
 
 ## Créditos
 
-Traducción y programación: Vorveloc Traducciones.
+Traducción y programación: Vorvek.Loc Traducciones.

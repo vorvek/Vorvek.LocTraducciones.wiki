@@ -6,7 +6,7 @@ con su dueño.
 
 - **Versión:** 1.0
 - **Estado:** traducción completa
-- **Descarga:** [Laplace-no-Ma-PCE-T-Es-v1.0.zip](https://github.com/vorvek/VorvelocTraducciones/raw/main/laplace-no-ma-pce/Laplace-no-Ma-PCE-T-Es-v1.0.zip)
+- **Descarga:** [Laplace-no-Ma-PCE-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/laplace-no-ma-pce/Laplace-no-Ma-PCE-T-Es-v1.0.zip)
 
 ![Subtítulos en la llegada a Newcam](images/laplace-voice-caption-gap.png)
 
@@ -116,4 +116,4 @@ Comprobado en el emulador con dos personajes de prueba; no hemos encontrado otro
 
 ## Créditos
 
-Traducción y programación: Vorveloc Traducciones.
+Traducción y programación: Vorvek.Loc Traducciones.

@@ -1,4 +1,4 @@
-# Vorveloc Traducciones
+# Vorvek.Loc Traducciones
 
 Parches y traducciones al español para juegos clásicos.
 

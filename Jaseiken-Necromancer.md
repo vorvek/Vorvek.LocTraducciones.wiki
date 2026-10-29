@@ -6,7 +6,7 @@ criaturas de los mitos de Cthulhu.
 
 - **Versión:** 1.0
 - **Estado:** traducción completa
-- **Descarga:** [Jaseiken-Necromancer-PCE-T-Es-v1.0.zip](https://github.com/vorvek/VorvelocTraducciones/raw/main/jaseiken-necromancer-pce/Jaseiken-Necromancer-PCE-T-Es-v1.0.zip)
+- **Descarga:** [Jaseiken-Necromancer-PCE-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/jaseiken-necromancer-pce/Jaseiken-Necromancer-PCE-T-Es-v1.0.zip)
 
 ![Crédito de la traducción antes de la introducción](images/necromancer-credito.png)
 
@@ -45,7 +45,7 @@ Si tu archivo mide 262.656 bytes, tiene una cabecera de copiadora de 512 bytes: 
 
 1. Aplica el parche con xdelta UI, Delta Patcher, [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o
    `xdelta3 -d -s original.pce parche.xdelta nuevo.pce`.
-2. El resultado mide 524.288 bytes (CRC32 `e404db45`).
+2. El resultado mide 524.288 bytes (CRC32 `12441d49`).
 
 El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 

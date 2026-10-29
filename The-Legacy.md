@@ -6,7 +6,7 @@ quiere abrirla.
 
 - **Versión:** 1.1
 - **Estado:** traducción completa y parche de compatibilidad
-- **Descarga:** [The-Legacy-DOS-T-Es-v1.1.zip](https://github.com/vorvek/VorvelocTraducciones/raw/main/the-legacy-dos/The-Legacy-DOS-T-Es-v1.1.zip)
+- **Descarga:** [The-Legacy-DOS-T-Es-v1.1.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/the-legacy-dos/The-Legacy-DOS-T-Es-v1.1.zip)
 
 ![Menú principal](images/legacy-menu.png)
 
