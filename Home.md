@@ -14,5 +14,6 @@ Parches y traducciones al español para juegos clásicos.
 | Tecmo Cup - Football Game<br><i>Copa Tecmo</i> | NES | Retraducción completa y contenido rehabilitado | [Tecmo Cup - Football Game](Tecmo-Cup-Football-Game) |
 | Yuuyami Doori Tankentai<br><i>La Patrulla del Ocaso</i> | PlayStation | Traducción completa | [Yuuyami Doori Tankentai](Yuuyami-Doori-Tankentai) |
 | Baroque / Baroque: Yuganda Mousou<br><i>Baroque: Delirios distorsionados</i> | Sega Saturn, PlayStation | Traducción completa | [Baroque](Baroque) |
+| Captain Tsubasa<br><i>Campeones: Oliver y Benji</i> | NES | Traducción completa | [Captain Tsubasa](Captain-Tsubasa) |
 
 Los parches están en las carpetas del repositorio y en la sección de *Releases*. No incluyen el juego: necesitas tu propia copia.
