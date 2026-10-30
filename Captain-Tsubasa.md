@@ -7,9 +7,9 @@ acerca, se elige una orden y una narración cuenta lo que pasa. El juego solo sa
 traduce al español desde el japonés, con los nombres del doblaje español de la serie.
 
 - **Título en español:** *Campeones: Oliver y Benji*
-- **Versión:** 1.2
+- **Versión:** 1.3
 - **Estado:** traducción completa
-- **Descarga:** [Captain-Tsubasa-NES-T-Es-v1.2.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/captain-tsubasa-nes/Captain-Tsubasa-NES-T-Es-v1.2.zip)
+- **Descarga:** [Captain-Tsubasa-NES-T-Es-v1.3.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/captain-tsubasa-nes/Captain-Tsubasa-NES-T-Es-v1.3.zip)
 
 ![Pantalla de título](images/tsubasa-titulo.png)
 
@@ -56,7 +56,7 @@ Si tu archivo tiene otra cabecera de 16 bytes, quítala y usa el parche sin cabe
 1. Aplica el parche que corresponda con xdelta UI, Delta Patcher,
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o
    `xdelta3 -d -s original.nes parche.xdelta nuevo.nes`.
-2. El resultado mide 393.232 bytes (CRC32 `bfd60fe1`).
+2. El resultado mide 393.232 bytes (CRC32 `efce6caf`).
 
 El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 
