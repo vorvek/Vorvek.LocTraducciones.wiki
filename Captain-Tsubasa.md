@@ -66,3 +66,9 @@ El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
   Pierre, Schneider, Napoleón...) llevan el nombre que se les dio después en España.
 - En la charla del descanso, el texto se escribe sobre las líneas del menú sin borrarlas. El juego original
   hace lo mismo.
+
+## Mecánicas del juego (spoilers)
+
+La página [Captain Tsubasa: mecánicas del juego](Captain-Tsubasa-Mecanicas) explica, a partir del código del
+juego, cómo funcionan el Vigor, los duelos, los tiros especiales, la experiencia y los niveles, y da las
+estadísticas de todos los rivales. Revela los dos torneos.
