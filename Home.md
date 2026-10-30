@@ -12,7 +12,7 @@ Parches y traducciones al español para juegos clásicos.
 | The Legacy: Realm of Terror<br><i>El legado: Reino del terror</i> | MS-DOS | Traducción completa | [The Legacy: Realm of Terror](The-Legacy) |
 | Vampir: Kyuuketsuki Densetsu<br><i>Vampir: La leyenda del vampiro</i> | PlayStation | Traducción completa | [Vampir: Kyuuketsuki Densetsu](Vampir-Kyuuketsuki-Densetsu) |
 | Tecmo Cup - Football Game<br><i>Copa Tecmo</i> | NES | Retraducción completa y contenido rehabilitado | [Tecmo Cup - Football Game](Tecmo-Cup-Football-Game) |
-| Yuuyami Doori Tankentai<br><i>La patrulla del ocaso</i> | PlayStation | Traducción completa | [Yuuyami Doori Tankentai](Yuuyami-Doori-Tankentai) |
+| Yuuyami Doori Tankentai<br><i>La Patrulla del Ocaso</i> | PlayStation | Traducción completa | [Yuuyami Doori Tankentai](Yuuyami-Doori-Tankentai) |
 | Baroque / Baroque: Yuganda Mousou<br><i>Baroque: Delirios distorsionados</i> | Sega Saturn, PlayStation | Traducción completa | [Baroque](Baroque) |
 
 Los parches están en las carpetas del repositorio y en la sección de *Releases*. No incluyen el juego: necesitas tu propia copia.
