@@ -8,9 +8,9 @@ muchos errores; este parche la traduce de nuevo. Además, la versión europea de
 de la versión japonesa que se ha restaurado también.
 
 - **Título en español:** *Copa Tecmo*
-- **Versión:** 1.1
+- **Versión:** 1.2
 - **Estado:** retraducción completa y contenido rehabilitado
-- **Descarga:** [Tecmo-Cup-Football-Game-NES-T-Es-v1.1.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/tecmo-cup-football-game-nes/Tecmo-Cup-Football-Game-NES-T-Es-v1.1.zip)
+- **Descarga:** [Tecmo-Cup-Football-Game-NES-T-Es-v1.2.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/tecmo-cup-football-game-nes/Tecmo-Cup-Football-Game-NES-T-Es-v1.2.zip)
 
 ![Pantalla de título](images/tecmocup-titulo.png)
 
@@ -56,7 +56,7 @@ Si tu archivo tiene otra cabecera de 16 bytes, quítala y usa el parche sin cabe
 1. Aplica el parche que corresponda con xdelta UI, Delta Patcher,
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o
    `xdelta3 -d -s original.nes parche.xdelta nuevo.nes`.
-2. El resultado mide 393.232 bytes (CRC32 `49973870`).
+2. El resultado mide 393.232 bytes (CRC32 `588860ff`).
 
 El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 
