@@ -147,6 +147,10 @@ Si el tiro llega a la portería, el portero hace Parada o Puños (Eddie también
 - **Alcance:** un jugador llega a la portería desde (nivel − 1, máximo 7) + 4 pasos. Desde más lejos, el
   balón no llega.
 
+Los mapas del campo por casillas de [Captain Tsubasa](Captain-Tsubasa-Mecanicas#el-campo-por-casillas)
+(distancia, alcance, ángulo del tiro, centros y zonas) valen también para Tecmo Cup: el campo y las reglas
+son los mismos.
+
 ## Tiros
 
 ### Potencia

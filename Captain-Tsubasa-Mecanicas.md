@@ -21,6 +21,7 @@ valores con los nombres de esa versión.
 
 - [Vigor](#vigor)
 - [Cómo se decide un duelo](#cómo-se-decide-un-duelo)
+- [El campo por casillas](#el-campo-por-casillas)
 - [Tiros](#tiros)
 - [Experiencia y niveles](#experiencia-y-niveles)
 - [Estadísticas de tu equipo](#estadísticas-de-tu-equipo)
@@ -96,7 +97,8 @@ juego calcula una fuerza de ataque y una de defensa con un número al azar, y la
   el Pase × 1,5.
 - **Ataque = valor × (128 a 256, al azar) / 4.** En el 3 % de los casos sale un **crítico**: el
   multiplicador pasa a 256-263.
-- Un tiro con mucho ángulo (más de 45° respecto a la portería) vale la mitad, salvo desde la boca de gol.
+- Un tiro con mucho ángulo (unos 44° o más respecto al eje del campo) vale la mitad, salvo desde la boca de
+  gol (ver [Ángulo del tiro](#ángulo-del-tiro)).
 
 ### Fuerza de la defensa
 
@@ -151,8 +153,67 @@ Si el tiro llega a la portería, el portero hace Parada o Puños (Warner tambié
 - **Cansancio del portero:** se reinicia en cada saque desde el centro. Cada tiro desde el último tercio del
   campo lo cansa (los tiros especiales, más). A partir de unos 11 disparos normales seguidos sin gol, cada
   tiro da más ventaja al tirador.
-- **Alcance:** un jugador llega a la portería desde (nivel − 1, máximo 7) + 4 pasos. Desde más lejos, el
-  balón no llega.
+- **Alcance:** depende de la distancia de la casilla y del nivel del tirador (ver [Distancia a la
+  portería](#distancia-a-la-portería)). Desde más lejos, el balón se queda corto.
+
+## El campo por casillas
+
+El juego no usa el campo dibujado, sino una rejilla de 10 × 6 casillas de 16 × 16 píxeles: 160 × 96 píxeles
+en total, la misma escala que el mapa del menú de pase [b0 `$AAAD`]. Los jugadores y el balón se mueven
+píxel a píxel, pero muchas reglas solo miran la casilla. El equipo que ataca juega siempre hacia la derecha:
+cuando ataca la máquina, el juego le da la vuelta al campo [b0 `$AA9C`], así que estos mapas sirven para los
+dos equipos. Casi todas las reglas tratan igual las dos bandas.
+
+### Distancia a la portería
+
+![Distancia de cada casilla a la portería rival](images/tsubasa-campo-distancia.png)
+
+Cada casilla tiene una distancia de 1 (boca de gol) a 10 [tabla b0 `$9C37`]. Sirve para dos cosas:
+
+- **Ventaja del tirador contra el portero:** −6 por cada punto de distancia (ver [Tiro contra el
+  portero](#tiro-contra-el-portero)).
+- **Alcance:** el balón avanza un punto de distancia por paso y cada paso gasta uno de alcance [b0
+  `$9158`]. El tirador tiene (nivel − 1, máximo 7) + 4 de alcance, así que tu tiro llega a la portería
+  desde una distancia de hasta alcance + 1: 5 en el nivel 1, 6 en el nivel 2, y todo el campo desde el
+  nivel 6. Si no llega, el balón se queda corto. La máquina es más prudente: solo tira si su alcance llega a
+  la distancia de la casilla [b0 `$9F4E`].
+
+### Ángulo del tiro
+
+![Zonas donde un tiro vale la mitad](images/tsubasa-campo-angulo.png)
+
+El juego mide la dirección desde el balón hasta el centro de la casilla del portero rival (puntos
+amarillos). Si esa dirección se separa del eje del campo unos 44° o más, el tiro vale la mitad [b0 `$9B21`,
+tabla `$BB75`]. El punto de mira es la casilla del portero si el tirador está rodeado, y la casilla de al
+lado (la otra fila de la boca de gol) si no lo está. Como el balón se mueve píxel a píxel, la línea cruza las
+casillas:
+
+- **Rojo:** el tiro vale la mitad en los dos casos.
+- **Amarillo:** vale la mitad solo en uno de los dos (según si el tirador está rodeado).
+- **Verde:** el tiro vale entero.
+- Las dos casillas de la boca de gol (marco azul) nunca dividen el tiro.
+
+### Centros
+
+![Casillas de los centros](images/tsubasa-campo-centros.png)
+
+Un pase solo puede ir por alto si sale de una casilla **P** (las dos casillas de cada banda junto a la línea
+de fondo rival) hacia un compañero que está en una casilla **R**, delante de la portería [b0 `$95EF`].
+Entonces es un centro: alto el 13 % de las veces para tu equipo (la mitad de las veces para la máquina) y
+bajo el resto. Con un centro bajo, el que lo recibe puede rematar de Volea o de Plancha; con uno alto, de
+Cabezazo o de Chilena. Cualquier otro pase va por el suelo, y el que lo recibe solo puede usar los tiros de
+balón por el suelo.
+
+### Zonas
+
+![Tercios, filas y zonas especiales](images/tsubasa-campo-zonas.png)
+
+- **Tercios** (Propio, Medio y Ataque) [b0 `$A653`]: la máquina decide su ataque según el tercio y, en el
+  tercio de ataque, según la fila: **B** banda, **I** intermedia, **C** centro (ver [Cómo juega la
+  máquina](#cómo-juega-la-máquina)). Los tiros desde el tercio de ataque cansan al portero.
+- **Boca de gol** (marco amarillo): desde aquí la máquina siempre tira, y el ángulo nunca divide el tiro.
+- **Zona del Neo Tigre** (casillas **N** y la boca de gol) [b0 `$9E2C`]: Lenders tiene que fallar el Tiro
+  del Tigre desde aquí para aprender el Neo Tigre.
 
 ## Tiros
 
@@ -197,8 +258,8 @@ Ejemplo: Oliver en el nivel 20 tiene índice 19 + 5 = 24. Su Tiro vale 60, su Ti
 y su Tigre Gemelo 191 (índice 37). Lenders en el nivel 20: Tiro 65, Tiro del Tigre 112 y Neo Tigre 160.
 
 **Centros:** un pase va por alto solo si sale desde una banda junto a la línea de fondo rival hacia un
-compañero delante de la portería. Para tu equipo, el centro es alto el 13 % de las veces y bajo el resto;
-para la máquina, alto la mitad de las veces [b0 `$95EF`].
+compañero delante de la portería (ver [Centros](#centros)). Para tu equipo, el centro es alto el 13 % de
+las veces y bajo el resto; para la máquina, alto la mitad de las veces [b0 `$95EF`].
 
 ### Tiros que se desbloquean
 
