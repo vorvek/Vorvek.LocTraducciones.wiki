@@ -56,7 +56,7 @@ Si tu archivo tiene otra cabecera de 16 bytes, quítala y usa el parche sin cabe
 1. Aplica el parche que corresponda con xdelta UI, Delta Patcher,
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o
    `xdelta3 -d -s original.nes parche.xdelta nuevo.nes`.
-2. El resultado mide 393.232 bytes (CRC32 `70e1d43b`).
+2. El resultado mide 393.232 bytes (CRC32 `bfd60fe1`).
 
 El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 
