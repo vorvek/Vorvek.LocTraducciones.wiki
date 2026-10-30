@@ -212,7 +212,7 @@ balón por el suelo.
   tercio de ataque, según la fila: **B** banda, **I** intermedia, **C** centro (ver [Cómo juega la
   máquina](#cómo-juega-la-máquina)). Los tiros desde el tercio de ataque cansan al portero.
 - **Boca de gol** (marco amarillo): desde aquí la máquina siempre tira, y el ángulo nunca divide el tiro.
-- **Zona del Neo Tigre** (casillas **N** y la boca de gol) [b0 `$9E2C`]: Lenders tiene que fallar el Tiro
+- **Zona del Neo Tigre** (casillas moradas) [b0 `$9E2C`]: Lenders tiene que fallar el Tiro
   del Tigre desde aquí para aprender el Neo Tigre.
 
 ## Tiros
