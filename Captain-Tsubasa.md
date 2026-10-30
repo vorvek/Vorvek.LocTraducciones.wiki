@@ -7,9 +7,9 @@ acerca, se elige una orden y una narración cuenta lo que pasa. El juego solo sa
 traduce al español desde el japonés, con los nombres del doblaje español de la serie.
 
 - **Título en español:** *Campeones: Oliver y Benji*
-- **Versión:** 1.0
+- **Versión:** 1.1
 - **Estado:** traducción completa
-- **Descarga:** [Captain-Tsubasa-NES-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/captain-tsubasa-nes/Captain-Tsubasa-NES-T-Es-v1.0.zip)
+- **Descarga:** [Captain-Tsubasa-NES-T-Es-v1.1.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/captain-tsubasa-nes/Captain-Tsubasa-NES-T-Es-v1.1.zip)
 
 ![Pantalla de título](images/tsubasa-titulo.png)
 
@@ -24,7 +24,8 @@ traduce al español desde el japonés, con los nombres del doblaje español de l
 - **Introducción y título** en español, con el logotipo de la serie *Campeones: Oliver y Benji* en lugar
   del japonés, también en su versión pequeña de la presentación de los partidos.
 - **Menús y estadísticas** con palabras completas: Vigor, Regate, Pase, Tiro, Segada, Marca, Corte...
-  La posición del jugador (GK, DF, MF, FW, CF) se muestra en verde junto al nombre, en una sola casilla.
+  La posición del jugador (GK, DF, MF, FW, CF) se muestra en azul celeste junto al nombre, en una sola
+  casilla.
 - **Fuente** nueva con minúsculas y acentos en el sitio de los kanas. Los nombres largos (Victorino,
   Schneider, Hernández, Montgomery) usan letras más estrechas para caber en los recuadros del partido.
 - **Contraseña** con letras, números y signos que no se confunden entre sí.
@@ -36,6 +37,7 @@ traduce al español desde el japonés, con los nombres del doblaje español de l
 ![Charla del entrenador](images/tsubasa-entrenador.png)
 ![Narración del partido](images/tsubasa-comentario.png)
 ![Menú de órdenes](images/tsubasa-menu.png)
+![Pase](images/tsubasa-pase.png)
 ![Defensa](images/tsubasa-defensa.png)
 ![Plantilla](images/tsubasa-equipo.png)
 
@@ -54,7 +56,7 @@ Si tu archivo tiene otra cabecera de 16 bytes, quítala y usa el parche sin cabe
 1. Aplica el parche que corresponda con xdelta UI, Delta Patcher,
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o
    `xdelta3 -d -s original.nes parche.xdelta nuevo.nes`.
-2. El resultado mide 393.232 bytes (CRC32 `d01014ee`).
+2. El resultado mide 393.232 bytes (CRC32 `0e0e939e`).
 
 El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 
