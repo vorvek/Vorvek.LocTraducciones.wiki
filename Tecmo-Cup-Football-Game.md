@@ -8,9 +8,9 @@ muchos errores; este parche la traduce de nuevo. Además, la versión europea de
 de la versión japonesa que se ha restaurado también.
 
 - **Título en español:** *Copa Tecmo*
-- **Versión:** 1.0
+- **Versión:** 1.1
 - **Estado:** retraducción completa y contenido rehabilitado
-- **Descarga:** [Tecmo-Cup-Football-Game-NES-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/tecmo-cup-football-game-nes/Tecmo-Cup-Football-Game-NES-T-Es-v1.0.zip)
+- **Descarga:** [Tecmo-Cup-Football-Game-NES-T-Es-v1.1.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/tecmo-cup-football-game-nes/Tecmo-Cup-Football-Game-NES-T-Es-v1.1.zip)
 
 ![Pantalla de título](images/tecmocup-titulo.png)
 
@@ -26,7 +26,7 @@ de la versión japonesa que se ha restaurado también.
 - **Historia, entrenador y anuncios** traducidos desde el inglés de Tecmo, que escribió estas escenas para
   esta versión. Vuelven los chistes que la versión española había quitado ("¡TECMO SUPER BOWL!",
   "¡Oppekepe!", "¡Mi verdadero nombre es Ryu Hayabusa!") y los textos que había cortado.
-- **Menús y estadísticas** con palabras completas: Tiro, Pase, Regate, Combi; Marca, Corte, Robo, Espera;
+- **Menús y estadísticas** con palabras completas: Tiro, Pase, Regate, Combi; Marca, Corte, Segada, Espera;
   Vigor y Nivel; el menú del entrenador (INFO, NOTAS, JUGAR, TABLA, EQUIPO) según el original japonés.
   "¿Y ahora?" y "¿A quién?" se redibujaron en la fuente pequeña del juego.
 - **Fuente** con acentos, mayúsculas acentuadas y el signo º; también en la fuente de la introducción.
@@ -56,7 +56,7 @@ Si tu archivo tiene otra cabecera de 16 bytes, quítala y usa el parche sin cabe
 1. Aplica el parche que corresponda con xdelta UI, Delta Patcher,
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o
    `xdelta3 -d -s original.nes parche.xdelta nuevo.nes`.
-2. El resultado mide 393.232 bytes (CRC32 `b3c7af68`).
+2. El resultado mide 393.232 bytes (CRC32 `49973870`).
 
 El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 
