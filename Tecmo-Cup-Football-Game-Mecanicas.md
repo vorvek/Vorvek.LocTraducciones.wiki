@@ -65,13 +65,12 @@ pueden usar sus tiros especiales todas las veces que quieran [b0 `$86A6`, `$8F72
 ### Recuperación
 
 - +1 a cada jugador cada 50 segundos de reloj (36 por cada parte).
-- En el descanso: + la cuarta parte del máximo. Antes de la prórroga: + la mitad del máximo.
-- Antes de cada partido: el máximo. El Vigor gastado no pasa de un partido a otro.
+- En el descanso: + 1/4 del valor máximo. 
+- Antes de la prórroga: + 1/2 del valor máximo.
 
 ### Vigor bajo
 
-- **Tiro y Combi:** si no tienes Vigor suficiente, el juego no hace la acción y vuelve al menú. No pierdes
-  ni tiempo ni Vigor.
+- **Tiro y Combi:** si no tienes Vigor suficiente, no puedes usarlos.
 - **Pase y Regate:** se hacen igual y el Vigor queda en 0. Un Regate con el Vigor a 0 vale la cuarta parte.
 - **Defensa y portero:** se hacen igual, el Vigor queda en 0 y el valor del jugador baja a la cuarta parte
   en ese duelo [b0 `$8C86`].
@@ -114,7 +113,7 @@ Cociente = Ataque / Defensa [b0 `$8ADF`, tabla `$9BFA`]:
 | menos de 64 | Gana el defensor. Con Segada o Corte, se queda el balón. Con Marca, detiene la acción: el atacante conserva el balón y elige otra vez. |
 
 El primer defensor que para el balón termina el duelo; los demás no actúan. Un defensor superado queda
-fuera de la jugada un rato (Marca 170 s, Corte 120 s, Segada 220 s de reloj).
+fuera de la jugada un rato (Marca 170 s, Corte 120 s, Segada 220 s en el reloj del juego).
 
 Con valores iguales, el cociente medio sale alrededor de 77: lo normal es un balón suelto. Para pasar limpio
 con regularidad hace falta más o menos el doble de valor que el defensor, o que el defensor use una acción
@@ -228,8 +227,8 @@ dejan el equipo.
 
 ### Experiencia al final del partido
 
-Al acabar cada partido, **los 8 grupos** reciben M puntos si no pierdes, o M / 4 si pierdes, aunque sus
-jugadores no hayan jugado [b6 `$D40C`]. Un partido perdido y repetido también da experiencia.
+Al acabar cada partido, **los 8 grupos** reciben M puntos si ganas o empatas (en la liguilla), o M / 4 si pierdes,
+aunque sus jugadores no hayan jugado [b6 `$D40C`]. Un partido perdido y repetido también da experiencia.
 
 | Rival | M | Rival | M |
 |---|---|---|---|
@@ -258,8 +257,7 @@ Mark, Alvan y Felix (clase 4). En la Copa Tecmo: clase 0 Robin, Ralph, Roger, Da
 Simon, Paolo, Marko, Nigel, Peter, Hans y Karl; clase 2 Kevin, Brett, James, John y Otto; clase 3 Cecil,
 Elvis y Lucas.
 
-Un gol de Robin contra Brasil da 44 × 640 / 256 = 110 puntos. La experiencia del final del partido es
-casi siempre mucho mayor.
+Un gol de Robin contra Brasil da 44 × 640 / 256 = 110 puntos.
 
 ### Un error de la versión española
 
@@ -273,6 +271,8 @@ experiencia sigue leyendo la dirección antigua [b3 `$FED8`]. Por eso esos punto
   casos, a nadie.
 
 La versión inglesa no tiene este error. La experiencia del final del partido funciona bien.
+
+La versión parcheada por esta traducción también tiene la corrección desde su versión 1.3.
 
 ### Niveles
 
@@ -320,8 +320,13 @@ personajes usan las mismas curvas; cada uno tiene un **bonus de niveles** en alg
 | Elvis | +8 | +8 | +5 | +12 | +7 | +15 |
 | Karl | +1 | +2 | +3 | 0 | 0 | 0 |
 
-Porteros (Pase / Parada / Puños): John 0 / 0 / 0; Eddie +15 / +3 / +3; Lucas +15 / +12 / +12. El Vigor
-máximo no tiene bonus.
+| Portero | Pase | Parada | Puños |
+|---|---|---|---|
+| John | 0 | 0 | 0 |
+| Eddie | +15 | +3 | +3 |
+| Lucas | +15 | +12 | +12 |
+
+El Vigor máximo no tiene bonus.
 
 ### Curvas
 
@@ -383,8 +388,11 @@ máximo no tiene bonus.
 | Elvis | 17/44/115/153 | 17/44/115/153 | 10/26/65/112 | 28/71/172/172 | 9/25/65/95 | 37/97/172/172 |
 | Karl | 9/22/59/153 | 9/25/65/153 | 9/22/54/112 | 9/23/60/172 | 5/12/33/95 | 9/23/60/172 |
 
-Porteros (Pase / Parada / Puños): John 12/42/111/255, 9/23/60/172, 11/28/74/211; Eddie 69/211/255/255,
-11/31/80/172, 14/37/98/211; Lucas 69/211/255/255, 28/73/172/172, 34/89/211/211.
+| Portero | Pase | Parada | Puños |
+|---|---|---|---|
+| John | 12/42/111/255 | 9/23/60/172 | 11/28/74/211 |
+| Eddie | 69/211/255/255 | 11/31/80/172 | 14/37/98/211 |
+| Lucas | 69/211/255/255 | 28/73/172/172 | 34/89/211/211 |
 
 ## El torneo
 
@@ -408,7 +416,7 @@ favor. Los otros partidos del grupo no se juegan: el juego tiene sus resultados 
 
 ### Derrotas
 
-No hay fin de partida: después de una derrota vuelves a la pantalla del entrenador y repites [b6 `$D39B`].
+Después de una derrota vuelves a la pantalla del entrenador y repites [b6 `$D39B`].
 
 - **Torneo nacional:** los partidos van por parejas (1-2, 3-4, 5-6, semifinal-final). Si pierdes, vuelves
   al primer partido de la pareja. Si pierdes la final, repites también la semifinal.
@@ -441,7 +449,7 @@ especial. Los rivales no gastan Vigor.
 | Nº 6, 8, 10 | MF | 8 | 8 | 7 | 8 | 5 | 8 | |
 | Nº 7, 9, 11 | FW | 8 | 8 | 7 | 8 | 5 | 8 | |
 
-Portero: el portero, Parada 9, Puños 11, Pase 12.
+Portero: Parada 9, Puños 11, Pase 12.
 
 ### ROSES (Torneo nacional, partido 2)
 
@@ -453,7 +461,7 @@ Portero: el portero, Parada 9, Puños 11, Pase 12.
 | Nº 6, 8 | MF | 8 | 8 | 7 | 9 | 5 | 9 | |
 | Nº 7, 11 | FW | 8 | 8 | 7 | 9 | 5 | 9 | |
 
-Portero: el portero, Parada 9, Puños 12, Pase 13.
+Portero: Parada 9, Puños 12, Pase 13.
 
 ### BOMBS (Torneo nacional, partido 3)
 
@@ -464,7 +472,7 @@ Portero: el portero, Parada 9, Puños 12, Pase 13.
 | Nº 6, 8, 10 | MF | 10 | 10 | 9 | 11 | 6 | 11 | |
 | Nº 7, 9, 11 | FW | 9 | 9 | 8 | 10 | 6 | 10 | |
 
-Portero: el portero, Parada 13, Puños 16, Pase 17.
+Portero: Parada 13, Puños 16, Pase 17.
 
 ### FROGS (Torneo nacional, partido 4)
 
@@ -476,7 +484,7 @@ Portero: el portero, Parada 13, Puños 16, Pase 17.
 | Nº 6, 8 | MF | 12 | 12 | 10 | 14 | 8 | 14 | |
 | Nº 7, 11 | FW | 10 | 10 | 9 | 11 | 6 | 11 | |
 
-Portero: el portero, Parada 14, Puños 17, Pase 19.
+Portero: Parada 14, Puños 17, Pase 19.
 
 ### ROCKS (Torneo nacional, partido 5)
 
@@ -486,7 +494,7 @@ Portero: el portero, Parada 14, Puños 17, Pase 19.
 | Nº 6, 8, 10 | MF | 12 | 12 | 10 | 14 | 8 | 14 | |
 | Nº 7, 9, 11 | FW | 14 | 14 | 11 | 15 | 8 | 15 | |
 
-Portero: el portero, Parada 15, Puños 19, Pase 21.
+Portero: Parada 15, Puños 19, Pase 21.
 
 ### ZAPS (Torneo nacional, partido 6)
 
@@ -498,7 +506,7 @@ Portero: el portero, Parada 15, Puños 19, Pase 21.
 | Nº 6, 8, 10 | MF | 17 | 17 | 14 | 19 | 10 | 19 | |
 | Nº 7, 11 | FW | 15 | 15 | 13 | 17 | 9 | 17 | |
 
-Portero: el portero, Parada 17, Puños 21, Pase 23.
+Portero: Parada 17, Puños 21, Pase 23.
 
 ### NINJA (Torneo nacional, semifinal)
 
@@ -509,7 +517,7 @@ Portero: el portero, Parada 17, Puños 21, Pase 23.
 | Nº 6, 8 | MF | 15 | 15 | 13 | 17 | 9 | 17 | |
 | Nº 7, 9, 11 | FW | 15 | 15 | 13 | 17 | 9 | 17 | |
 
-Portero: el portero, Parada 23, Puños 28, Pase 42.
+Portero: Parada 23, Puños 28, Pase 42.
 
 ### SEALS (Torneo nacional, final)
 
@@ -532,7 +540,7 @@ Portero: **Eddie**, Parada 37, Puños 45, Pase 69.
 | Nº 6, 8, 10 | MF | 18 | 18 | 15 | 21 | 11 | 21 | |
 | Nº 7, 9, 11 | FW | 22 | 22 | 18 | 25 | 14 | 25 | |
 
-Portero: el portero, Parada 23, Puños 28, Pase 42.
+Portero: Parada 23, Puños 28, Pase 42.
 
 ### Arabia (EAU)
 
@@ -544,7 +552,7 @@ Portero: el portero, Parada 23, Puños 28, Pase 42.
 | Nº 6, 8 | MF | 44 | 44 | 35 | 50 | 27 | 50 | |
 | Nº 7, 11 | FW | 48 | 48 | 38 | 55 | 30 | 55 | |
 
-Portero: el portero, Parada 66, Puños 81, Pase 122.
+Portero: Parada 66, Puños 81, Pase 122.
 
 ### Camerún (CAM)
 
@@ -555,7 +563,7 @@ Portero: el portero, Parada 66, Puños 81, Pase 122.
 | Nº 6, 8, 10 | MF | 44 | 44 | 35 | 50 | 27 | 50 | |
 | Nº 7, 11 | FW | 44 | 59 | 45 | 50 | 32 | 41 | |
 
-Portero: el portero, Parada 66, Puños 81, Pase 122.
+Portero: Parada 66, Puños 81, Pase 122.
 
 ### CEI
 
@@ -577,7 +585,7 @@ Portero: **Jozef**, Parada 117, Puños 144, Pase 232.
 | Nº 6, 8, 10 | MF | 44 | 59 | 45 | 50 | 32 | 41 | |
 | Nº 7, 11 | FW | 44 | 59 | 45 | 50 | 32 | 41 | |
 
-Portero: el portero, Parada 34, Puños 41, Pase 62.
+Portero: Parada 34, Puños 41, Pase 62.
 
 ### Polonia (POL)
 
@@ -587,7 +595,7 @@ Portero: el portero, Parada 34, Puños 41, Pase 62.
 | Nº 6, 8, 10 | MF | 33 | 33 | 26 | 37 | 20 | 37 | |
 | Nº 7, 9, 11 | FW | 44 | 44 | 35 | 50 | 27 | 50 | |
 
-Portero: el portero, Parada 45, Puños 55, Pase 83.
+Portero: Parada 45, Puños 55, Pase 83.
 
 ### China (CHN)
 
@@ -598,7 +606,7 @@ Portero: el portero, Parada 45, Puños 55, Pase 83.
 | Nº 6, 8 | MF | 48 | 48 | 34 | 37 | 29 | 37 | |
 | Nº 7, 9, 11 | FW | 48 | 48 | 34 | 37 | 29 | 37 | |
 
-Portero: el portero, Parada 45, Puños 55, Pase 83.
+Portero: Parada 45, Puños 55, Pase 83.
 
 ### Austria (AUT)
 
@@ -609,7 +617,7 @@ Portero: el portero, Parada 45, Puños 55, Pase 83.
 | Nº 6, 8, 10 | MF | 36 | 36 | 29 | 41 | 22 | 41 | |
 | Nº 9, 11 | FW | 44 | 59 | 45 | 50 | 32 | 41 | |
 
-Portero: el portero, Parada 41, Puños 50, Pase 75.
+Portero: Parada 41, Puños 50, Pase 75.
 
 ### Argentina (ARG)
 
@@ -620,7 +628,7 @@ Portero: el portero, Parada 41, Puños 50, Pase 75.
 | Nº 6, 8, 10 | MF | 40 | 40 | 32 | 45 | 25 | 45 | |
 | Nº 7, 9 | FW | 40 | 40 | 36 | 32 | 35 | 32 | |
 
-Portero: el portero, Parada 55, Puños 67, Pase 101.
+Portero: Parada 55, Puños 67, Pase 101.
 
 ### Uruguay (URU)
 
@@ -630,7 +638,7 @@ Portero: el portero, Parada 55, Puños 67, Pase 101.
 | Nº 6, 8, 10 | MF | 30 | 30 | 24 | 34 | 18 | 34 | |
 | Nº 7, 9, 11 | FW | 30 | 30 | 24 | 34 | 18 | 34 | |
 
-Portero: el portero, Parada 31, Puños 37, Pase 57.
+Portero: Parada 31, Puños 37, Pase 57.
 
 ### Checoslovaquia (CHE)
 
@@ -640,7 +648,7 @@ Portero: el portero, Parada 31, Puños 37, Pase 57.
 | Nº 6, 8, 10 | MF | 30 | 30 | 24 | 34 | 18 | 34 | |
 | Nº 7, 9, 11 | FW | 33 | 33 | 26 | 37 | 20 | 37 | |
 
-Portero: el portero, Parada 34, Puños 41, Pase 62.
+Portero: Parada 34, Puños 41, Pase 62.
 
 ### Alemania (ALE) (Copa Tecmo, semifinal)
 
@@ -652,7 +660,7 @@ Portero: el portero, Parada 34, Puños 41, Pase 62.
 | Nº 6, 8 | MF | 104 | 95 | 65 | 60 | 51 | 66 | |
 | Nº 7, 11 | FW | 104 | 95 | 65 | 60 | 51 | 66 | |
 
-Portero: el portero, Parada 60, Puños 74, Pase 111.
+Portero: Parada 60, Puños 74, Pase 111.
 
 ### Brasil (BRA) (Copa Tecmo, final)
 
@@ -698,8 +706,6 @@ al azar.
 - **El portero va al otro lado:** gol, salvo 1 de cada 8 tiros, que se van fuera.
 - **El portero acierta el lado:** gol solo si el Tiro del tirador es más o menos igual o mayor que el Pase
   del portero (el valor de portero que el juego llama «Pase»), y tampoco entra 1 de cada 8.
-
-En la tanda no se gasta Vigor.
 
 ## Reloj
 
