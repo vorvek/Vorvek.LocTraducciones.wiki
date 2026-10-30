@@ -67,3 +67,9 @@ El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 - Se ha eliminado el nombre del jugador al mostrar las opciones defensivas, para dejar más espacio.
 - La segunda página de las notas de Anne muestra caracteres sueltos antes del primer partido. El juego
   original hace lo mismo: esa página muestra el resultado del partido anterior.
+
+## Mecánicas del juego (spoilers)
+
+La página [Tecmo Cup - Football Game: mecánicas del juego](Tecmo-Cup-Football-Game-Mecanicas) explica, a
+partir del código del juego, cómo funcionan el Vigor, los duelos, los tiros especiales, la experiencia y los
+niveles, y da las estadísticas de todos los rivales. Revela todo el torneo.
