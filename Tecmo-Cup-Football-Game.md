@@ -64,7 +64,6 @@ El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 
 - Se mantienen los nombres de Tecmo Cup: personajes, equipos y los tiros especiales de la versión española
   (el Rugido de Damon, el Cañonazo...), solo con la ortografía corregida.
-- En el menú de defensa la orden elegida ocupa la fila entera de la ventana y tapa el nombre del defensor:
-  después del nombre solo cabían cuatro letras. El nombre sigue a la vista en la ventana de estadísticas.
+- Se ha eliminado el nombre del jugador al mostrar las opciones defensivas, para dejar más espacio.
 - La segunda página de las notas de Anne muestra caracteres sueltos antes del primer partido. El juego
   original hace lo mismo: esa página muestra el resultado del partido anterior.
