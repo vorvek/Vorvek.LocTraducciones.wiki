@@ -4,7 +4,8 @@
 nombres de personajes y equipos. Robin Field, hijo de un futbolista famoso, lleva a su equipo por el torneo
 nacional y después por la Copa Tecmo. Los partidos se juegan como un juego de rol: cada vez que un rival se
 acerca, se elige una orden y una narración cuenta lo que pasa. España recibió una versión en español con
-muchos errores; este parche la traduce de nuevo.
+muchos errores; este parche la traduce de nuevo. Además, la versión europea desactivó parte del contenido
+de la versión japonesa que se ha restaurado también.
 
 - **Título en español:** *Copa Tecmo*
 - **Versión:** 1.0
@@ -31,7 +32,6 @@ muchos errores; este parche la traduce de nuevo.
 - **Fuente** con acentos, mayúsculas acentuadas y el signo º; también en la fuente de la introducción.
 - **ROM ampliada** de 128 a 256 KB de programa para que quepa el texto en español, con una cabecera NES 2.0
   que indica que el juego es PAL.
-- **Crédito** de Vorvek.Loc Traducciones en la pantalla de título.
 
 ![Introducción](images/tecmocup-intro.png)
 ![Anuncio del torneo](images/tecmocup-anuncio.png)
