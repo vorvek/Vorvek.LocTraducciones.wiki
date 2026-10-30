@@ -8,7 +8,7 @@ muchos errores; este parche la traduce de nuevo.
 
 - **Título en español:** *Copa Tecmo*
 - **Versión:** 1.0
-- **Estado:** traducción completa
+- **Estado:** retraducción completa y contenido rehabilitado
 - **Descarga:** [Tecmo-Cup-Football-Game-NES-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/tecmo-cup-football-game-nes/Tecmo-Cup-Football-Game-NES-T-Es-v1.0.zip)
 
 ![Pantalla de título](images/tecmocup-titulo.png)
