@@ -75,4 +75,5 @@ El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 
 La página [Tecmo Cup - Football Game: mecánicas del juego](Tecmo-Cup-Football-Game-Mecanicas) explica, a
 partir del código del juego, cómo funcionan el Vigor, los duelos, los tiros especiales, la experiencia y los
-niveles, y da las estadísticas de todos los rivales. Revela todo el torneo.
+niveles, y da las estadísticas de todos los rivales. Revela todo el torneo. El juego original, *Captain
+Tsubasa*, funciona igual: ver [Captain Tsubasa: mecánicas del juego](Captain-Tsubasa-Mecanicas).

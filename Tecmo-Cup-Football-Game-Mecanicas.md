@@ -12,6 +12,10 @@ que fue posible. Entre corchetes van algunas direcciones del código para quien 
 
 El nivel es el que muestra la pantalla del equipo (de 1 a 32).
 
+*Tecmo Cup - Football Game* es *Captain Tsubasa* con otros nombres: el código y las tablas son iguales. La
+página [Captain Tsubasa: mecánicas del juego](Captain-Tsubasa-Mecanicas) da los mismos valores con los
+nombres de esa versión (Robin es Oliver, Damon es Lenders, Eddie es Warner, Elvis es Julian y Cecil es Tom).
+
 ## Contenido
 
 - [Vigor](#vigor)
