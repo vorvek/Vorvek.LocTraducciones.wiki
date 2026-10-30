@@ -730,5 +730,3 @@ si Cecil está en el equipo y si Damon ya aprendió el Cañonazo, más una suma 
   C-Acróbata solo funcionan en tu equipo.
 - **Alemania** tiene mejores jugadores sin nombre que **Brasil**, pero Brasil tiene los mejores rivales del
   juego y a Arthur, el mejor portero (Parada 175).
-- Los nombres originales: Robin es Tsubasa Ozora, Damon es Kojiro Hyuga, Eddie es Ken Wakashimazu, Paolo y
-  Marko son los gemelos Tachibana. El Rugido es el *Tiger Shot* y el Griterío el *Drive Tiger*.
