@@ -747,8 +747,8 @@ La máquina usa las mismas tablas con su Táctica y su Defensa.
 ## Los torneos
 
 Hay 34 fases en línea recta: no hay ramas [b0 `$8000`, `$0026`]. Quién es el rival depende solo de la fase, y las
-victorias suben la fase de una en una. La «liguilla» del Mundial es una eliminatoria más: el juego no tiene tablas de
-puntos.
+victorias suben la fase de una en una. La «liguilla» del Mundial es una eliminatoria más; a diferencia del primer
+juego, aquí no hay tablas de puntos. ¡Todo un downgrade!
 
 | Fase | Tu equipo | Rival | Partes | Empate | Si pierdes, vuelves a | W |
 |---|---|---|---|---|---|---|
@@ -792,13 +792,8 @@ W / 4.
 
 ### Derrotas
 
-No hay fin de partida. Tras una derrota vuelves a la fase de la columna «Si pierdes», sin perder experiencia ni
-técnicas [b0 `$81E6`]. Las fases van por parejas, así que perder puede costar dos partidos:
-
-- Perder contra Corinthians te devuelve a Fluminense.
-- Perder la final del Mundial o su repetición te devuelve a Alemania.
-
-Ningún partido exige perder y ninguno tiene una derrota preparada.
+A parte de repetir el partido o volver al anterior (la tabla de la sección previa te dice a qué partido vas si pierdes) no hay
+nada particular con las derrotas. No hay escenas específicas por perder algún partido.
 
 ### Empates
 
