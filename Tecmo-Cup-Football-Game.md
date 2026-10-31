@@ -8,9 +8,9 @@ muchos errores; este parche la traduce de nuevo. Además, la versión europea de
 de la versión japonesa que se ha restaurado también.
 
 - **Título en español:** *Copa Tecmo*
-- **Versión:** 1.3
+- **Versión:** 1.4
 - **Estado:** retraducción completa y contenido rehabilitado
-- **Descarga:** [Tecmo-Cup-Football-Game-NES-T-Es-v1.3.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/tecmo-cup-football-game-nes/Tecmo-Cup-Football-Game-NES-T-Es-v1.3.zip)
+- **Descarga:** [Tecmo-Cup-Football-Game-NES-T-Es-v1.4.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/tecmo-cup-football-game-nes/Tecmo-Cup-Football-Game-NES-T-Es-v1.4.zip)
 
 ![Pantalla de título](images/tecmocup-titulo.png)
 
@@ -35,6 +35,10 @@ de la versión japonesa que se ha restaurado también.
 - **Experiencia corregida:** en la versión española, la experiencia de los goles, las paradas y los balones
   recuperados iba al portero o a nadie. Ahora va al jugador que hace la acción (ver [mecánicas del
   juego](Tecmo-Cup-Football-Game-Mecanicas#un-error-de-la-versión-española)).
+- **Marcador** con abreviaturas de tres letras (RAZ, TOP, GEM...); los porteros sin nombre se llaman
+  «Portero».
+- **Gráficos:** el cambio de gráficos a mitad de pantalla se hace a tiempo. Desaparecen la línea de color
+  sobre la esquina de los recuadros en la segunda parte y los fotogramas con la mitad inferior estropeada.
 
 ![Introducción](images/tecmocup-intro.png)
 ![Anuncio del torneo](images/tecmocup-anuncio.png)
@@ -59,7 +63,7 @@ Si tu archivo tiene otra cabecera de 16 bytes, quítala y usa el parche sin cabe
 1. Aplica el parche que corresponda con xdelta UI, Delta Patcher,
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o
    `xdelta3 -d -s original.nes parche.xdelta nuevo.nes`.
-2. El resultado mide 393.232 bytes (CRC32 `29d9adfe`).
+2. El resultado mide 393.232 bytes (CRC32 `ea8e1c23`).
 
 El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 
