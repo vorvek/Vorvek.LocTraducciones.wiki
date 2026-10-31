@@ -531,7 +531,8 @@ tienen el mismo nivel. Las estrellas van solas:
 
 - **Victoria:** todos los grupos reciben W, aunque no jueguen [b1 `$AF79`]. W sale en la tabla de [Los
   torneos](#los-torneos).
-- **Derrota:** todos los grupos reciben W / 4. Perder y repetir también da experiencia.
+- **Derrota:** todos los grupos reciben W / 4. Perder y repetir también da experiencia, y es técnicamente
+  la forma de única forma de grindear en este juego.
 - **Empate:** no da nada; siempre acaba en prórroga, penaltis, repetición o derrota.
 - **Acciones de tu equipo, durante el partido** [b1 `$AFC2`]: **puntos = (W_bajo / 4) × F × 4 / 256**, con
   W_bajo = W módulo 256 y F de esta tabla, para el grupo del jugador. Ganar un duelo como atacante solo cuenta si
@@ -554,7 +555,7 @@ Las finales de los torneos (Flamengo, Tojú, Japón) tienen W = 0 y no dan exper
 
 ### Niveles
 
-Nivel máximo: 64, que exige 65 535 puntos. La experiencia no pasa de ese número [b1 `$BA90`, `$B02E`].
+Nivel máximo: 64, que exige 65 535 puntos. [b1 `$BA90`, `$B02E`].
 
 | Nivel | Exp. | Nivel | Exp. | Nivel | Exp. | Nivel | Exp. |
 |---|---|---|---|---|---|---|---|
