@@ -1500,9 +1500,3 @@ vuelve al título.
   llama. De esa tabla sale el nivel 41 de la final; solo con victorias se llega a cerca del nivel 19 (*derivado*).
 - La escena `$09`, la narración de inicio del Campeonato escolar: ninguna tabla la llama.
 - Los dos «Salida» y el «Pase» del portero: salen en la ficha y el partido no los lee.
-
-## Curiosidades
-
-- **Perder da experiencia.** Una derrota da W / 4 a todos y se repite la fase: se puede subir de nivel perdiendo, salvo
-  contra los rivales con W = 0.
-- **Benji** tiene unas 4 veces más críticos que los demás porteros.
