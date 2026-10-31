@@ -7,9 +7,9 @@ una narración cuenta lo que pasa. El juego solo salió en Japón; este parche l
 japonés, con los nombres del doblaje español de la serie.
 
 - **Título en español:** *Campeones - Oliver y Benji - Supergoleador*
-- **Versión:** 1.0
+- **Versión:** 1.1
 - **Estado:** traducción completa
-- **Descarga:** [Captain-Tsubasa-II-NES-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/captain-tsubasa-ii-super-striker-nes/Captain-Tsubasa-II-NES-T-Es-v1.0.zip)
+- **Descarga:** [Captain-Tsubasa-II-NES-T-Es-v1.1.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/captain-tsubasa-ii-super-striker-nes/Captain-Tsubasa-II-NES-T-Es-v1.1.zip)
 
 ![Pantalla de título](images/tsubasa2-titulo.png)
 
@@ -51,7 +51,7 @@ Si tu archivo tiene otra cabecera de 16 bytes, quítala y usa el parche sin cabe
 1. Aplica el parche que corresponda con xdelta UI, Delta Patcher,
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o
    `xdelta3 -d -s original.nes parche.xdelta nuevo.nes`.
-2. El resultado mide 655.376 bytes (CRC32 `a6b65c53`).
+2. El resultado mide 655.376 bytes (CRC32 `8a272870`).
 
 El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 
@@ -66,4 +66,3 @@ El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 - Las fichas y las listas de jugadores muestran 9 casillas por nombre. En la pantalla con banquillo solo caben 6,
   y los nombres más largos acaban en punto (Babin.).
 - La casilla F (Fin) de la pantalla de contraseña termina de escribirla.
-- El rótulo MEETING de las reuniones se queda en inglés.
