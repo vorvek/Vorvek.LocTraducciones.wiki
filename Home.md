@@ -15,6 +15,6 @@ Parches y traducciones al español para juegos clásicos.
 | Yuuyami Doori Tankentai<br><i>La Patrulla del Ocaso</i> | PlayStation | Traducción completa | [Yuuyami Doori Tankentai](Yuuyami-Doori-Tankentai) |
 | Baroque / Baroque: Yuganda Mousou<br><i>Baroque: Delirios distorsionados</i> | Sega Saturn, PlayStation | Traducción completa | [Baroque](Baroque) |
 | Captain Tsubasa<br><i>Campeones: Oliver y Benji</i> | NES | Traducción completa | [Captain Tsubasa](Captain-Tsubasa) |
-| Captain Tsubasa Vol. II: Super Striker<br><i>Campeones - Oliver y Benji - Supergoleador</i> | NES | Traducción completa | [Captain Tsubasa II](Captain-Tsubasa-II) |
+| Captain Tsubasa Vol. II: Super Striker<br><i>Campeones - Oliver y Benji - Supergoleador</i> | NES | Localización completa | [Captain Tsubasa II](Captain-Tsubasa-II) |
 
 Los parches están en las carpetas del repositorio y en la sección de *Releases*. No incluyen el juego: necesitas tu propia copia.

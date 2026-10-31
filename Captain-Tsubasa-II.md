@@ -3,13 +3,13 @@
 *Captain Tsubasa Vol. II: Super Striker* (Tecmo, 1990) es la segunda parte de *Captain Tsubasa* para
 Famicom. Tsubasa juega la Copa Río en Brasil, y la historia sigue con el campeonato escolar, la Copa Japón y
 el Mundial. Los partidos se juegan como un juego de rol: cada vez que un rival se acerca, se elige una orden y
-una narración cuenta lo que pasa. El juego solo salió en Japón; este parche lo traduce al español desde el
+una narración cuenta lo que pasa. El juego solo salió en Japón; este parche lo localiza al español desde el
 japonés, con los nombres del doblaje español de la serie de 1983-1986.
 
 - **Título en español:** *Campeones - Oliver y Benji - Supergoleador*
-- **Versión:** 1.2
+- **Versión:** 1.3
 - **Estado:** localización completa
-- **Descarga:** [Captain-Tsubasa-II-NES-T-Es-v1.2.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/captain-tsubasa-ii-super-striker-nes/Captain-Tsubasa-II-NES-T-Es-v1.2.zip)
+- **Descarga:** [Captain-Tsubasa-II-NES-T-Es-v1.3.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/captain-tsubasa-ii-super-striker-nes/Captain-Tsubasa-II-NES-T-Es-v1.3.zip)
 
 ![Pantalla de título](images/tsubasa2-titulo.png)
 
@@ -24,7 +24,7 @@ japonés, con los nombres del doblaje español de la serie de 1983-1986.
 - **Título** con el logotipo de la serie *Campeones: Oliver y Benji* y el subtítulo *Supergoleador*, también en
   su versión pequeña de la presentación de los partidos.
 - **Menús y fichas** con palabras completas: Control, Despeje, Disputa, Regate, Segada, Bloqueo...
-- **Fuente** nueva con minúsculas y acentos en el sitio de los kanas. Algunos nombres largos usan combinaciones 
+- **Fuente** nueva con minúsculas y acentos en el sitio de los kanas. Algunos nombres largos usan combinaciones
   de dos letras más estrechas en un único espacio para caber.
 - **Contraseña** con letras, números y signos que no se confunden entre sí.
 - **ROM ampliada** de 256 a 512 KB de programa para que quepa el texto en español.
@@ -51,7 +51,7 @@ Si tu archivo tiene otra cabecera de 16 bytes, quítala y usa el parche sin cabe
 1. Aplica el parche que corresponda con xdelta UI, Delta Patcher,
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o
    `xdelta3 -d -s original.nes parche.xdelta nuevo.nes`.
-2. El resultado mide 655.376 bytes (CRC32 `2cf8960b`).
+2. El resultado mide 655.376 bytes (CRC32 `2383a9f8`).
 
 El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 
@@ -63,6 +63,9 @@ El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 - **Becky Pearson:** Youko Katagiri se creó para este juego y no aparece en ninguna otra parte. Es la hermana de
   Katagiri, que en el doblaje español se llama Kirk Pearson, así que aquí se llama Becky Pearson.
 - El entrenador Takahashi mantiene su nombre.
-- Las fichas y las listas de jugadores muestran 9 casillas por nombre. En la pantalla con banquillo solo caben 6,
-  y los nombres más largos acaban en punto (Babin.).
 - La casilla F (Fin) de la pantalla de contraseña termina de escribirla.
+
+## Mecánicas del juego (spoilers)
+
+La página [Captain Tsubasa II: mecánicas del juego](Captain-Tsubasa-II-Mecanicas) explica, a partir del código del
+juego, cómo funcionan los partidos, las técnicas, la experiencia, los torneos, los rivales y la contraseña.
