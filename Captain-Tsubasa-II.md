@@ -1,14 +1,14 @@
 # Captain Tsubasa Vol. II: Super Striker (NES)
 
-*Captain Tsubasa Vol. II: Super Striker* (Tecmo, 1990) es la segunda parte de *Campeones: Oliver y Benji* para
-Famicom. Oliver juega la Copa Río en Brasil, y la historia sigue con el campeonato escolar, la Copa Japón y
+*Captain Tsubasa Vol. II: Super Striker* (Tecmo, 1990) es la segunda parte de *Captain Tsubasa* para
+Famicom. Tsubasa juega la Copa Río en Brasil, y la historia sigue con el campeonato escolar, la Copa Japón y
 el Mundial. Los partidos se juegan como un juego de rol: cada vez que un rival se acerca, se elige una orden y
 una narración cuenta lo que pasa. El juego solo salió en Japón; este parche lo traduce al español desde el
-japonés, con los nombres del doblaje español de la serie.
+japonés, con los nombres del doblaje español de la serie de 1983-1986.
 
 - **Título en español:** *Campeones - Oliver y Benji - Supergoleador*
 - **Versión:** 1.2
-- **Estado:** traducción completa
+- **Estado:** localización completa
 - **Descarga:** [Captain-Tsubasa-II-NES-T-Es-v1.2.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/captain-tsubasa-ii-super-striker-nes/Captain-Tsubasa-II-NES-T-Es-v1.2.zip)
 
 ![Pantalla de título](images/tsubasa2-titulo.png)
@@ -24,8 +24,8 @@ japonés, con los nombres del doblaje español de la serie.
 - **Título** con el logotipo de la serie *Campeones: Oliver y Benji* y el subtítulo *Supergoleador*, también en
   su versión pequeña de la presentación de los partidos.
 - **Menús y fichas** con palabras completas: Control, Despeje, Disputa, Regate, Segada, Bloqueo...
-- **Fuente** nueva con minúsculas y acentos en el sitio de los kanas. Algunos nombres largos usan letras más
-  estrechas para caber.
+- **Fuente** nueva con minúsculas y acentos en el sitio de los kanas. Algunos nombres largos usan combinaciones 
+  de dos letras más estrechas en un único espacio para caber.
 - **Contraseña** con letras, números y signos que no se confunden entre sí.
 - **ROM ampliada** de 256 a 512 KB de programa para que quepa el texto en español.
 
@@ -61,7 +61,7 @@ El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
   Newpi. Los extranjeros que no tienen nombre en el doblaje se quedan como están. Las técnicas que no salen en
   el doblaje se han traducido desde el japonés.
 - **Becky Pearson:** Youko Katagiri se creó para este juego y no aparece en ninguna otra parte. Es la hermana de
-  Katagiri, que en el doblaje se llama Kirk Pearson, así que aquí se llama Becky Pearson.
+  Katagiri, que en el doblaje español se llama Kirk Pearson, así que aquí se llama Becky Pearson.
 - El entrenador Takahashi mantiene su nombre.
 - Las fichas y las listas de jugadores muestran 9 casillas por nombre. En la pantalla con banquillo solo caben 6,
   y los nombres más largos acaban en punto (Babin.).
