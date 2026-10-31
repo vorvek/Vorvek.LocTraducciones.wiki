@@ -6,9 +6,9 @@ el perro de Nao, y reúnen los rumores que corren por el colegio y por el barrio
 detrás del colegio, ven al cuervo de rostro humano: según el rumor, quien lo ve muere antes de cien días.
 
 - **Título en español:** *La Patrulla del Ocaso*
-- **Versión:** 1.1
+- **Versión:** 1.2
 - **Estado:** traducción completa
-- **Descarga:** [Yuuyami-Doori-Tankentai-PS1-T-Es-v1.1.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/yuuyami-doori-tankentai-ps1/Yuuyami-Doori-Tankentai-PS1-T-Es-v1.1.zip)
+- **Descarga:** [Yuuyami-Doori-Tankentai-PS1-T-Es-v1.2.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/yuuyami-doori-tankentai-ps1/Yuuyami-Doori-Tankentai-PS1-T-Es-v1.2.zip)
 
 ![Introducción](images/yuuyami-intro.png)
 
@@ -19,9 +19,10 @@ detrás del colegio, ven al cuervo de rostro humano: según el rumor, quien lo v
 - **Fuente nueva de ancho variable** con acentos, ñ, ¿, ¡ y « ».
 - **Subtítulos de la película de introducción:** los dibuja el propio juego encima del vídeo; el vídeo no se ha vuelto
   a codificar.
-- **Gráficos redibujados en español:** menús, controles, pantalla de consulta, cuaderno de rumores, tarjetas de cada
-  día, fecha (con el día de la semana en una letra: L M X J V S D), pantallas de guardar y cargar, mensajes de la
-  tarjeta de memoria y aviso inicial.
+- **Subtítulo para la voz del cuervo:** la voz que se oye cuando aparece el cuervo lleva subtítulo.
+- **Gráficos redibujados en español:** menús, menú de pausa, controles, pantalla de consulta, cuaderno de rumores,
+  tarjetas de cada día, fecha (con el día de la semana en una letra: L M X J V S D), pantallas de guardar y cargar,
+  mensajes de la tarjeta de memoria y aviso inicial.
 - **Mapas de la ciudad:** rótulos de lugares y calles en el mapa general y en todos los niveles de zoom, mapas
   ovalados y nombres de calles de la pantalla de elección de ruta, y el mapa del cartel del inicio del paseo.
 - **Pantalla de título:** el título en español, *La Patrulla del Ocaso*, aparece debajo del logotipo japonés.
