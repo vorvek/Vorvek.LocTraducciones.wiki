@@ -63,9 +63,18 @@ El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 - **Becky Pearson:** Youko Katagiri se creó para este juego y no aparece en ninguna otra parte. Es la hermana de
   Katagiri, que en el doblaje español se llama Kirk Pearson, así que aquí se llama Becky Pearson.
 - El entrenador Takahashi mantiene su nombre.
-- **Fallo del juego original corregido:** desde Francia, los puntos de experiencia de las acciones del partido
-  se hundían (un gol daba 1 punto en lugar de 49).
 - La casilla F (Fin) de la pantalla de contraseña termina de escribirla.
+
+## Fallo del juego corregido
+
+El parche corrige un fallo de experiencia del juego original. Cada partido tiene un valor de recompensa (W), y los
+puntos de una acción, como marcar un gol o ganar un duelo, salen de W / 4. W ocupa dos bytes, y al dividirlo el
+código original movía esos bytes en el orden equivocado y perdía el byte alto. Mientras W no pasa de 255 no se nota.
+Desde Francia, W vale 266 o más, y el cálculo solo usaba lo que pasaba de 256: con 266 usaba 10, así que un gol daba
+1 punto en lugar de 49.
+
+Con el parche, esos puntos siguen subiendo hasta el final del juego. Los partidos anteriores a Francia no cambian, ni
+tampoco la experiencia que se recibe por ganar o perder un partido.
 
 ## Mecánicas del juego (spoilers)
 
