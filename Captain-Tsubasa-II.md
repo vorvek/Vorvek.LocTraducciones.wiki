@@ -7,9 +7,9 @@ una narración cuenta lo que pasa. El juego solo salió en Japón; este parche l
 japonés, con los nombres del doblaje español de la serie de 1983-1986.
 
 - **Título en español:** *Campeones - Oliver y Benji - Supergoleador*
-- **Versión:** 1.3
+- **Versión:** 1.4
 - **Estado:** localización completa
-- **Descarga:** [Captain-Tsubasa-II-NES-T-Es-v1.3.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/captain-tsubasa-ii-super-striker-nes/Captain-Tsubasa-II-NES-T-Es-v1.3.zip)
+- **Descarga:** [Captain-Tsubasa-II-NES-T-Es-v1.4.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/captain-tsubasa-ii-super-striker-nes/Captain-Tsubasa-II-NES-T-Es-v1.4.zip)
 
 ![Pantalla de título](images/tsubasa2-titulo.png)
 
@@ -51,7 +51,7 @@ Si tu archivo tiene otra cabecera de 16 bytes, quítala y usa el parche sin cabe
 1. Aplica el parche que corresponda con xdelta UI, Delta Patcher,
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o
    `xdelta3 -d -s original.nes parche.xdelta nuevo.nes`.
-2. El resultado mide 655.376 bytes (CRC32 `2383a9f8`).
+2. El resultado mide 655.376 bytes (CRC32 `7c754f08`).
 
 El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 
@@ -63,6 +63,8 @@ El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 - **Becky Pearson:** Youko Katagiri se creó para este juego y no aparece en ninguna otra parte. Es la hermana de
   Katagiri, que en el doblaje español se llama Kirk Pearson, así que aquí se llama Becky Pearson.
 - El entrenador Takahashi mantiene su nombre.
+- **Fallo del juego original corregido:** desde Francia, los puntos de experiencia de las acciones del partido
+  se hundían (un gol daba 1 punto en lugar de 49).
 - La casilla F (Fin) de la pantalla de contraseña termina de escribirla.
 
 ## Mecánicas del juego (spoilers)

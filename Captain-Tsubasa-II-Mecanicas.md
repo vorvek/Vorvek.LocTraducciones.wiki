@@ -531,10 +531,10 @@ tienen el mismo nivel. Las estrellas van solas:
 - **Victoria:** todos los grupos reciben W, aunque no jueguen [b1 `$AF79`]. W sale en la tabla de [Los
   torneos](#los-torneos).
 - **Derrota:** todos los grupos reciben W / 4. Perder y repetir también da experiencia, y es técnicamente
-  la forma de única forma de grindear en este juego.
+  la única forma de grindear en este juego.
 - **Empate:** no da nada; siempre acaba en prórroga, penaltis, repetición o derrota.
-- **Acciones de tu equipo, durante el partido** [b1 `$AFC2`]: **puntos = (W_bajo / 4) × F × 4 / 256**, con
-  W_bajo = W módulo 256 y F de esta tabla, para el grupo del jugador. Ganar un duelo como atacante solo cuenta si
+- **Acciones de tu equipo, durante el partido** [b1 `$AFC2`]: **puntos = (W / 4) × F × 4 / 256**, con
+  F de esta tabla, para el grupo del jugador. Ganar un duelo como atacante solo cuenta si
   había defensores. Los rivales no ganan nada.
 
 | Clase | Quién | Gol | Atacante gana | Defensor gana | Portero gana |
@@ -546,9 +546,8 @@ tienen el mismo nivel. Las estrellas van solas:
 | 4 | Everett, Jason, James, Yuma, Julian | 24 | 4 | 2 | 4 |
 | 5 | Winters, Peterson, Bright, Mellow | 26 | 6 | 2 | 4 |
 
-Un gol de Oliver contra Fluminense da (82 / 4) × 48 × 4 / 256 = 15 puntos. **Fallo del juego:** al calcular, el código
-pierde la parte alta de W [b1 `$AFDD`], así que desde Francia, donde W pasa de 255, los puntos de acción se hunden: 266
-módulo 256 son 10, y un gol da 1 punto.
+Un gol de Oliver contra Fluminense da (82 / 4) × 48 × 4 / 256 = 15 puntos. **Fallo del juego original, corregido en este parche:** el
+código perdía la parte alta de W [b1 `$AFDD`], así que desde Francia, donde W pasa de 255, un gol daba 1 punto en lugar de 49.
 
 Las finales de los torneos (Flamengo, Tojú, Japón) tienen W = 0 y no dan experiencia.
 
