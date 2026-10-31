@@ -6,9 +6,9 @@ el perro de Nao, y reúnen los rumores que corren por el colegio y por el barrio
 detrás del colegio, ven al cuervo de rostro humano: según el rumor, quien lo ve muere antes de cien días.
 
 - **Título en español:** *La Patrulla del Ocaso*
-- **Versión:** 1.2
+- **Versión:** 1.3
 - **Estado:** traducción completa
-- **Descarga:** [Yuuyami-Doori-Tankentai-PS1-T-Es-v1.2.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/yuuyami-doori-tankentai-ps1/Yuuyami-Doori-Tankentai-PS1-T-Es-v1.2.zip)
+- **Descarga:** [Yuuyami-Doori-Tankentai-PS1-T-Es-v1.3.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/yuuyami-doori-tankentai-ps1/Yuuyami-Doori-Tankentai-PS1-T-Es-v1.3.zip)
 
 ![Introducción](images/yuuyami-intro.png)
 
@@ -19,7 +19,7 @@ detrás del colegio, ven al cuervo de rostro humano: según el rumor, quien lo v
 - **Fuente nueva de ancho variable** con acentos, ñ, ¿, ¡ y « ».
 - **Subtítulos de la película de introducción:** los dibuja el propio juego encima del vídeo; el vídeo no se ha vuelto
   a codificar.
-- **Subtítulo para la voz del cuervo:** la voz que se oye cuando aparece el cuervo lleva subtítulo.
+- **Subtítulos para las voces de la cuenta atrás:** las voces que anuncian los días que quedan llevan subtítulo.
 - **Gráficos redibujados en español:** menús, menú de pausa, controles, pantalla de consulta, cuaderno de rumores,
   tarjetas de cada día, fecha (con el día de la semana en una letra: L M X J V S D), pantallas de guardar y cargar,
   mensajes de la tarjeta de memoria y aviso inicial.
