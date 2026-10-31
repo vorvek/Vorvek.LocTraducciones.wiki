@@ -24,6 +24,7 @@ nombres de esa versión (Robin es Oliver, Damon es Lenders, Eddie es Warner, Elv
 - [Tiros](#tiros)
 - [Experiencia y niveles](#experiencia-y-niveles)
 - [Estadísticas de tu equipo](#estadísticas-de-tu-equipo)
+- [Tu equipo](#tu-equipo)
 - [El torneo](#el-torneo)
 - [Equipos rivales](#equipos-rivales)
 - [Cómo juega la máquina](#cómo-juega-la-máquina)
@@ -460,6 +461,21 @@ El Vigor máximo no tiene bonus.
 | John | 12/42/111/255 | 9/23/60/172 | 11/28/74/211 |
 | Eddie | 69/211/255/255 | 11/31/80/172 | 14/37/98/211 |
 | Lucas | 69/211/255/255 | 28/73/172/172 | 34/89/211/211 |
+
+## Tu equipo
+
+- **Torneo nacional (RAZORS):** Robin, Kevin, Brett, Ralph, Brook, James, John (portero), David, Mark, Alvan
+  y Felix. Son 11 justos: no hay banquillo.
+- **Después de la final del torneo nacional (TOPS):** se unen Simon, Paolo, Marko, Nigel, Peter, Roger,
+  Damon, Otto, Eddie (portero), Hans, Elvis y Karl. Se van David, Mark, Alvan y Felix. Salen de inicio Eddie;
+  Nigel, James, Simon y Roger; Marko, Peter y Robin; Karl, Damon y Paolo. Los demás empiezan en el banquillo
+  [alineación b0 `$85C4`].
+- **Cecil:** se une solo, al ganar el amistoso. En el *Captain Tsubasa* japonés había que buscar a su
+  personaje (Taro Misaki) por París después del amistoso y de cada partido del torneo mundial; Tecmo quitó la
+  búsqueda y el juego lo da por encontrado nada más empezarla [b5 `$D71E`]. Puede jugar desde el primer
+  partido del grupo, desde el banquillo. Comparte grupo de experiencia con Elvis y Lucas.
+- **Lucas (portero):** solo está en la plantilla en la final contra Brasil, y empieza en el banquillo:
+  tienes que hacer tú el cambio [b1 `$C8B6`].
 
 ## El torneo
 
