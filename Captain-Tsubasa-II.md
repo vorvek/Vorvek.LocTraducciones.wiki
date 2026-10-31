@@ -1,0 +1,69 @@
+# Captain Tsubasa Vol. II: Super Striker (NES)
+
+*Captain Tsubasa Vol. II: Super Striker* (Tecmo, 1990) es la segunda parte de *Campeones: Oliver y Benji* para
+Famicom. Oliver juega la Copa Río en Brasil, y la historia sigue con el campeonato escolar, la Copa Japón y
+el Mundial. Los partidos se juegan como un juego de rol: cada vez que un rival se acerca, se elige una orden y
+una narración cuenta lo que pasa. El juego solo salió en Japón; este parche lo traduce al español desde el
+japonés, con los nombres del doblaje español de la serie.
+
+- **Título en español:** *Campeones - Oliver y Benji - Supergoleador*
+- **Versión:** 1.0
+- **Estado:** traducción completa
+- **Descarga:** [Captain-Tsubasa-II-NES-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/captain-tsubasa-ii-super-striker-nes/Captain-Tsubasa-II-NES-T-Es-v1.0.zip)
+
+![Pantalla de título](images/tsubasa2-titulo.png)
+
+## Qué se hizo
+
+- **Historia completa:** la Copa Río, el campeonato escolar, la Copa Japón, el Mundial y el final del juego.
+- **Narraciones de los partidos** traducidas desde el japonés, con los gritos de los jugadores y los nombres de
+  los tiros especiales.
+- **Reuniones del equipo**, con los datos de cada rival.
+- **Nombres del doblaje español** de la serie de 1983: Oliver, Benji, Tom, Mark Lenders, Julian Ross, Bruce,
+  Patty...; y los equipos Newteam, Tojú, Muppet, Flynet...
+- **Título** con el logotipo de la serie *Campeones: Oliver y Benji* y el subtítulo *Supergoleador*, también en
+  su versión pequeña de la presentación de los partidos.
+- **Menús y fichas** con palabras completas: Control, Despeje, Disputa, Regate, Segada, Bloqueo...
+- **Fuente** nueva con minúsculas y acentos en el sitio de los kanas. Algunos nombres largos usan letras más
+  estrechas para caber.
+- **Contraseña** con letras, números y signos que no se confunden entre sí.
+- **ROM ampliada** de 256 a 512 KB de programa para que quepa el texto en español.
+
+![Presentación del partido](images/tsubasa2-presentacion.png)
+![Reunión del equipo](images/tsubasa2-reunion.png)
+![Equipo](images/tsubasa2-equipo.png)
+![Ficha del jugador](images/tsubasa2-ficha.png)
+![Partido](images/tsubasa2-partido.png)
+![Contraseña](images/tsubasa2-contrasena.png)
+
+## Cómo aplicar el parche
+
+Necesitas el cartucho japonés que coincida con No-Intro: *Captain Tsubasa II - Super Striker (Japan)*. Hay un
+parche para el archivo con cabecera y otro para el archivo sin cabecera.
+
+| Archivo de origen | Tamaño | CRC32 | SHA-1 |
+|---|---|---|---|
+| `Captain Tsubasa II - Super Striker (Japan).nes` | 393.232 bytes | `149dac0c` | `49bb04a2165f80d1eb936b259e68cb9cf2b57143` |
+| `Captain Tsubasa II - Super Striker (Japan).unh` (sin cabecera) | 393.216 bytes | `31b44c65` | `ad2ec724d6e2dc8e396995431dd2e10995222ed8` |
+
+Si tu archivo tiene otra cabecera de 16 bytes, quítala y usa el parche sin cabecera.
+
+1. Aplica el parche que corresponda con xdelta UI, Delta Patcher,
+   [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o
+   `xdelta3 -d -s original.nes parche.xdelta nuevo.nes`.
+2. El resultado mide 655.376 bytes (CRC32 `a6b65c53`).
+
+El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
+
+## Notas
+
+- Los nombres siguen el doblaje español de la serie de 1983. Nankatsu es el Newteam, y su instituto, el Colegio
+  Newpi. Los extranjeros que no tienen nombre en el doblaje se quedan como están. Las técnicas que no salen en
+  el doblaje se han traducido desde el japonés.
+- **Becky Pearson:** Youko Katagiri se creó para este juego y no aparece en ninguna otra parte. Es la hermana de
+  Katagiri, que en el doblaje se llama Kirk Pearson, así que aquí se llama Becky Pearson.
+- El entrenador Takahashi mantiene su nombre.
+- Las fichas y las listas de jugadores muestran 9 casillas por nombre. En la pantalla con banquillo solo caben 6,
+  y los nombres más largos acaban en punto (Babin.).
+- La casilla F (Fin) de la pantalla de contraseña termina de escribirla.
+- El rótulo MEETING de las reuniones se queda en inglés.
