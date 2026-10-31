@@ -1506,4 +1506,3 @@ vuelve al título.
 - **Perder da experiencia.** Una derrota da W / 4 a todos y se repite la fase: se puede subir de nivel perdiendo, salvo
   contra los rivales con W = 0.
 - **Benji** tiene unas 4 veces más críticos que los demás porteros.
-- **Faltas:** a diferencia del primer juego, aquí hay faltas, tiros libres y penaltis en jugada.
