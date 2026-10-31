@@ -17,4 +17,4 @@ Parches y traducciones al español para juegos clásicos.
 | Captain Tsubasa<br><i>Campeones: Oliver y Benji</i> | NES | Traducción completa | [Captain Tsubasa](Captain-Tsubasa) |
 | Captain Tsubasa Vol. II: Super Striker<br><i>Campeones - Oliver y Benji - Supergoleador</i> | NES | Localización completa | [Captain Tsubasa II](Captain-Tsubasa-II) |
 
-Los parches están en las carpetas del repositorio y en la sección de *Releases*. No incluyen el juego: necesitas tu propia copia.
+Los parches están en las carpetas del repositorio y en la sección de *Releases*. No incluyen el juego: necesitas tus propias copias. En general, para las releases de este repositorio se utilizan imágenes de Redump.org y ROMs No-Intro.
