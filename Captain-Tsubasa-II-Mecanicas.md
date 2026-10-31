@@ -36,7 +36,6 @@ juego](Captain-Tsubasa-Mecanicas) no vale para este.
 - [Reloj](#reloj)
 - [Contraseña](#contraseña)
 - [Final y contenido oculto](#final-y-contenido-oculto)
-- [Curiosidades](#curiosidades)
 
 ## Estadísticas y fuerza
 
