@@ -17,5 +17,6 @@ Parches y traducciones al español para juegos clásicos.
 | Captain Tsubasa<br><i>Campeones: Oliver y Benji</i> | NES / Famicom | Traducción completa | [Captain Tsubasa](Captain-Tsubasa) |
 | Captain Tsubasa Vol. II: Super Striker<br><i>Campeones - Oliver y Benji - Supergoleador</i> | NES / Famicom | Localización completa | [Captain Tsubasa II](Captain-Tsubasa-II) |
 | Gungriffon: The Eurasian Conflict<br><i>Gungriffon - El Conflicto Euroasiático</i> | Sega Saturn | Traducción completa | [Gungriffon: The Eurasian Conflict](Gungriffon-The-Eurasian-Conflict) |
+| Gungriffon II<br><i>Gungriffon II</i> | Sega Saturn | Traducción completa | [Gungriffon II](Gungriffon-II) |
 
 Los parches están en las carpetas del repositorio y en la sección de *Releases*. No incluyen el juego: necesitas tus propias copias. En general, para las releases de este repositorio se utilizan imágenes de Redump.org y ROMs No-Intro.
