@@ -46,13 +46,14 @@ El archivo `LEEME.txt` del .zip tiene las instrucciones completas y las sumas de
 ## Notas de traducción
 
 - **Las escenas de radio:** Lily de Berlín es la locutora de una emisora enemiga. Los soldados de la unidad la oyen y
-  comentan las noticias entre ellos, y ella no los oye. Estas escenas no tienen guion en el disco: los subtítulos se han
-  sacado del audio, con efectos de radio y explosiones encima. Algunas frases no se entienden, y en esos casos el
-  subtítulo lleva «…» o la lectura más probable. Pulsar Start en las instrucciones corta la escena.
+  comentan las noticias entre ellos durante las pantallas de briefing. Estas escenas no tienen guion en el disco: los subtítulos
+  se han sacado del audio, con efectos de radio y explosiones encima. Algunas frases no se entienden, y en esos casos el
+  subtítulo lleva «…» o la lectura más probable.
 - **Estilo militar:** el texto mantiene el estilo de una orden y usa los términos actuales de las Fuerzas Armadas de
   España, como «carro de combate», «contracarro» y «alférez», con «punto» y «guía» para los dos vehículos de una
   pareja. Un subordinado se dirige a un superior con «mi» y el empleo («mi capitán»).
-- **Escenarios y operaciones:** los nombres se traducen, por ejemplo PREEMPTIVE ATTACK = ATAQUE PREVENTIVO.
+- **Escenarios y operaciones:** los nombres se traducen, por ejemplo PREEMPTIVE ATTACK = ATAQUE PREVENTIVO. La última misión
+  se llama "BOUNCER" originalmente, pero "PORTERO" quedaba un poco flojo, así que se ha traducido por "ASALTO FINAL".
 - **Lo que queda sin traducir:** las voces, en japonés y en inglés; los comentarios hablados del resultado tienen su texto
   en pantalla. Como en el original japonés, siguen en inglés la secuencia de arranque del ordenador y los instrumentos de
   la cabina.
