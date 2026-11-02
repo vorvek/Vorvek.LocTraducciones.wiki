@@ -6,17 +6,17 @@ Parches y traducciones al español para juegos clásicos.
 
 | Juego | Sistema | Estado | Página |
 |---|---|---|---|
-| Laplace no Ma<br><i>El demonio de Laplace</i> | PC Engine CD / TurboGrafx-CD | Traducción completa | [Laplace no Ma](Laplace-no-Ma) |
-| Germs: Nerawareta Machi<br><i>Germs: La ciudad señalada</i> | PlayStation | Traducción completa | [Germs: Nerawareta Machi](Germs-Nerawareta-Machi) |
-| Jaseiken Necromancer<br><i>Nigromante: La espada maldita</i> | PC Engine / TurboGrafx-16| Traducción completa | [Jaseiken Necromancer](Jaseiken-Necromancer) |
-| The Legacy: Realm of Terror<br><i>El legado: Reino del terror</i> | MS-DOS | Traducción completa | [The Legacy: Realm of Terror](The-Legacy) |
-| Vampir: Kyuuketsuki Densetsu<br><i>Vampir: La leyenda del vampiro</i> | PlayStation | Traducción completa | [Vampir: Kyuuketsuki Densetsu](Vampir-Kyuuketsuki-Densetsu) |
-| Tecmo Cup - Football Game<br><i>Copa Tecmo</i> | NES / Famicom | Retraducción completa y contenido rehabilitado | [Tecmo Cup - Football Game](Tecmo-Cup-Football-Game) |
-| Yuuyami Doori Tankentai<br><i>La Patrulla del Ocaso</i> | PlayStation | Traducción completa | [Yuuyami Doori Tankentai](Yuuyami-Doori-Tankentai) |
 | Baroque / Baroque: Yuganda Mousou<br><i>Baroque: Delirios distorsionados</i> | Sega Saturn, PlayStation | Traducción completa | [Baroque](Baroque) |
-| Captain Tsubasa<br><i>Campeones: Oliver y Benji</i> | NES / Famicom | Traducción completa | [Captain Tsubasa](Captain-Tsubasa) |
+| Captain Tsubasa<br><i>Campeones: Oliver y Benji</i> | NES / Famicom | Localización completa | [Captain Tsubasa](Captain-Tsubasa) |
 | Captain Tsubasa Vol. II: Super Striker<br><i>Campeones - Oliver y Benji - Supergoleador</i> | NES / Famicom | Localización completa | [Captain Tsubasa II](Captain-Tsubasa-II) |
-| Gungriffon: The Eurasian Conflict<br><i>Gungriffon - El Conflicto Euroasiático</i> | Sega Saturn | Traducción completa | [Gungriffon: The Eurasian Conflict](Gungriffon-The-Eurasian-Conflict) |
+| Germs: Nerawareta Machi<br><i>Germs: La ciudad señalada</i> | PlayStation | Traducción completa | [Germs: Nerawareta Machi](Germs-Nerawareta-Machi) |
 | Gungriffon II<br><i>Gungriffon II</i> | Sega Saturn | Traducción completa | [Gungriffon II](Gungriffon-II) |
+| Gungriffon: The Eurasian Conflict<br><i>Gungriffon - El Conflicto Euroasiático</i> | Sega Saturn | Traducción completa | [Gungriffon: The Eurasian Conflict](Gungriffon-The-Eurasian-Conflict) |
+| Jaseiken Necromancer<br><i>Nigromante: La espada maldita</i> | PC Engine / TurboGrafx-16 | Traducción completa | [Jaseiken Necromancer](Jaseiken-Necromancer) |
+| Laplace no Ma<br><i>El demonio de Laplace</i> | PC Engine CD / TurboGrafx-CD | Traducción completa | [Laplace no Ma](Laplace-no-Ma) |
+| Tecmo Cup - Football Game<br><i>Copa Tecmo</i> | NES / Famicom | Retraducción completa y contenido rehabilitado | [Tecmo Cup - Football Game](Tecmo-Cup-Football-Game) |
+| The Legacy: Realm of Terror<br><i>El legado: Reino del terror</i> | MS-DOS | Traducción completa y parche de compatibilidad | [The Legacy: Realm of Terror](The-Legacy) |
+| Vampir: Kyuuketsuki Densetsu<br><i>Vampir: La leyenda del vampiro</i> | PlayStation | Traducción completa | [Vampir: Kyuuketsuki Densetsu](Vampir-Kyuuketsuki-Densetsu) |
+| Yuuyami Doori Tankentai<br><i>La Patrulla del Ocaso</i> | PlayStation | Traducción completa | [Yuuyami Doori Tankentai](Yuuyami-Doori-Tankentai) |
 
 Los parches están en las carpetas del repositorio y en la sección de *Releases*. No incluyen el juego: necesitas tus propias copias. En general, para las releases de este repositorio se utilizan imágenes de Redump.org y ROMs No-Intro.

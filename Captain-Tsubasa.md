@@ -8,7 +8,7 @@ traduce al español desde el japonés, con los nombres del doblaje español de l
 
 - **Título en español:** *Campeones: Oliver y Benji*
 - **Versión:** 1.3
-- **Estado:** traducción completa
+- **Estado:** localización completa
 - **Descarga:** [Captain-Tsubasa-NES-T-Es-v1.3.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/captain-tsubasa-nes/Captain-Tsubasa-NES-T-Es-v1.3.zip)
 
 ![Pantalla de título](images/tsubasa-titulo.png)

@@ -109,7 +109,7 @@ Un nombre corto gana carisma: cada posición vacía da Carisma +1.
 
 Aleatorios: entre 5 y 9 (tres de cada cuatro veces) o entre 5 y 14 (una de cada cuatro). No dependen de la fecha.
 
-Comprobado en el emulador con dos personajes de prueba; no hemos encontrado otros usos de la fecha en el juego.
+Comprobado en el emulador con dos personajes de prueba; no se han encontrado otros usos de la fecha en el juego.
 
 </details>
 
