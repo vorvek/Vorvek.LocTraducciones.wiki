@@ -12,6 +12,7 @@ Parches y traducciones al español para juegos clásicos.
 | Germs: Nerawareta Machi<br><i>Germs: La ciudad señalada</i> | PlayStation | Traducción completa | [Germs: Nerawareta Machi](Germs-Nerawareta-Machi) |
 | Gungriffon II<br><i>Gungriffon II</i> | Sega Saturn | Traducción completa | [Gungriffon II](Gungriffon-II) |
 | Gungriffon: The Eurasian Conflict<br><i>Gungriffon - El Conflicto Euroasiático</i> | Sega Saturn | Traducción completa | [Gungriffon: The Eurasian Conflict](Gungriffon-The-Eurasian-Conflict) |
+| Horror Tour / Zeddas: Servant of Sheol<br><i>Horror Tour</i> | Sega Saturn, PC (Windows 3.1) | Traducción completa | [Horror Tour](Horror-Tour) |
 | Jaseiken Necromancer<br><i>Nigromante: La espada maldita</i> | PC Engine / TurboGrafx-16 | Traducción completa | [Jaseiken Necromancer](Jaseiken-Necromancer) |
 | Laplace no Ma<br><i>El demonio de Laplace</i> | PC Engine CD / TurboGrafx-CD | Traducción completa | [Laplace no Ma](Laplace-no-Ma) |
 | Tecmo Cup - Football Game<br><i>Copa Tecmo</i> | NES / Famicom | Retraducción completa y contenido rehabilitado | [Tecmo Cup - Football Game](Tecmo-Cup-Football-Game) |
