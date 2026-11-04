@@ -15,6 +15,7 @@ Parches y traducciones al español para juegos clásicos.
 | Horror Tour / Zeddas: Servant of Sheol<br><i>Horror Tour</i> | Sega Saturn, PC (Windows 3.1) | Traducción completa | [Horror Tour](Horror-Tour) |
 | Jaseiken Necromancer<br><i>Nigromante: La espada maldita</i> | PC Engine / TurboGrafx-16 | Traducción completa | [Jaseiken Necromancer](Jaseiken-Necromancer) |
 | Laplace no Ma<br><i>El demonio de Laplace</i> | PC Engine CD / TurboGrafx-CD | Traducción completa | [Laplace no Ma](Laplace-no-Ma) |
+| Mansion of Hidden Souls / Yumemi Yakata no Monogatari<br><i>Mansión de las Almas Ocultas</i> | Mega-CD | Traducción completa | [Mansion of Hidden Souls](Mansion-of-Hidden-Souls) |
 | Sweet Home<br><i>Sweet Home</i> | NES / Famicom | Traducción completa | [Sweet Home](Sweet-Home) |
 | Tecmo Cup - Football Game<br><i>Copa Tecmo</i> | NES / Famicom | Retraducción completa y contenido rehabilitado | [Tecmo Cup - Football Game](Tecmo-Cup-Football-Game) |
 | The Legacy: Realm of Terror<br><i>El legado: Reino del terror</i> | MS-DOS | Traducción completa y parche de compatibilidad | [The Legacy: Realm of Terror](The-Legacy) |
