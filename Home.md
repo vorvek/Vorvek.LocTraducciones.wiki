@@ -9,7 +9,7 @@ Parches y traducciones al español para juegos clásicos.
 | Baroque / Baroque: Yuganda Mousou<br><i>Baroque: Delirios distorsionados</i> | Sega Saturn, PlayStation | Traducción completa | [Baroque](Baroque) |
 | Captain Tsubasa<br><i>Campeones: Oliver y Benji</i> | NES / Famicom | Localización completa | [Captain Tsubasa](Captain-Tsubasa) |
 | Captain Tsubasa Vol. II: Super Striker<br><i>Campeones - Oliver y Benji - Supergoleador</i> | NES / Famicom | Localización completa | [Captain Tsubasa II](Captain-Tsubasa-II) |
-| Death Bringer<br><i>Death Bringer - El Caballero de la Oscuridad</i> | Mega-CD | Traducción completa | [Death Bringer](Death-Bringer-Mega-CD) |
+| Death Bringer<br><i>Death Bringer - El Caballero de la Oscuridad</i> | Mega-CD | Traducción completa y mejoras | [Death Bringer](Death-Bringer-Mega-CD) |
 | Germs: Nerawareta Machi<br><i>Germs: La ciudad señalada</i> | PlayStation | Traducción completa | [Germs: Nerawareta Machi](Germs-Nerawareta-Machi) |
 | Gungriffon II<br><i>Gungriffon II</i> | Sega Saturn | Traducción completa | [Gungriffon II](Gungriffon-II) |
 | Gungriffon: The Eurasian Conflict<br><i>Gungriffon - El Conflicto Euroasiático</i> | Sega Saturn | Traducción completa | [Gungriffon: The Eurasian Conflict](Gungriffon-The-Eurasian-Conflict) |

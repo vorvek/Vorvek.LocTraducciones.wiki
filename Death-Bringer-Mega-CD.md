@@ -1,13 +1,12 @@
 # Death Bringer (Mega-CD)
 
-*Death Bringer* (デスブリンガー, Telenet Japan, 1992) es un juego de rol en primera persona que solo salió en Japón
-para Mega-CD. El protagonista, un joven aventurero del pueblo de Solon, se enfrenta a los Caballeros de Diga y al
-libro sagrado de las tinieblas que da nombre al juego. La versión de PC Engine CD es un juego distinto y tendrá su
-propio parche.
+*Death Bringer* (デスブリンガー, Telenet Japan, 1992) es un juego de rol en primera persona. Es un port de un clásico
+de 1988 para PC-9801 que tuvo un lanzamiento limitado a Japón. El protagonista, un joven aventurero del pueblo de Solon,
+se enfrenta a los Caballeros de Diga y al libro sagrado de las tinieblas que da nombre al juego.
 
 - **Título en español:** *Death Bringer - El Caballero de la Oscuridad*
 - **Versión:** 1.0
-- **Estado:** traducción completa
+- **Estado:** traducción completa y mejoras
 - **Descarga:** [Death-Bringer-MegaCD-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/releases/download/death-bringer-mega-cd-v1.0/Death-Bringer-MegaCD-T-Es-v1.0.zip)
 
 ![Introducción](images/deathbringer-mcd-subtitulos.png)
@@ -18,15 +17,28 @@ propio parche.
 - **Traducción de todos los textos:** diálogos, menús, tiendas, objetos, armas, hechizos, enemigos, lugares y mensajes.
 - **Fuente nueva de ancho variable**, dibujada a mano, con acentos, ñ, ¿ y ¡.
 - **Pantalla del nombre con letras latinas:** mayúsculas, minúsculas, letras con acento, ñ y apóstrofo (el botón B
-  cambia de página). El nombre tiene hasta 6 letras.
+  cambia de página entre mayúsculas y minúsculas).
 - **Subtítulos en español para las escenas habladas:** la introducción, la historia del comienzo, las escenas de fin de
   partida y el final.
 - **Créditos del principio y del final** redibujados en español.
 - **Pantalla de estado, combates y tiendas** en español, también los rótulos que el original tiene en inglés.
+
+## Mejoras
+
+El port de Mega-CD es bastante mediocre, así que adicionalmente se le ha dado un lavado de cara para hacerlo un poco más agradable de jugar:
+
+- **Exploración más ágil:** el mando se lee en cada fotograma y ya no se pierden pulsaciones cortas; los pasos y giros
+  son un 27 % más rápidos, porque la vista 3D solo se redibuja cuando cambia.
+- **Combates:** la pantalla de combate aparece antes (unos 0,6 segundos menos de espera).
+- **Cargas más rápidas** al cambiar de zona y al empezar las escenas.
+- **Un solo fundido al entrar en una zona:** el original hacía aparecer la vista 3D dos veces seguidas.
 - **Flechas de movimiento:** las flechas de giro y de avance se quedan en pantalla medio segundo (en el original se
-  borraban al momento), debajo de los rótulos de lugar.
+  borraban al momento, ¡pero solo a veces!), debajo de los rótulos de lugar.
+- **Diálogos letra a letra:** el texto aparece letra a letra; cualquier botón (A, B, C o Start) muestra la página
+  entera. Se han mejorado las rutinas de dibujado de cajas de texto también para que sean algo más fluidas.
 
 ![Diálogo](images/deathbringer-mcd-dialogo.png)
+![Combate](images/deathbringer-mcd-combate.png)
 ![Tienda](images/deathbringer-mcd-tienda.png)
 ![Menú de campamento](images/deathbringer-mcd-campamento.png)
 ![Créditos](images/deathbringer-mcd-creditos.png)
@@ -49,12 +61,15 @@ El archivo `LEEME.txt` del .zip tiene las instrucciones completas y las sumas de
 
 ## Notas de traducción
 
-- **El protagonista no tiene nombre por defecto:** el jugador lo escribe al empezar, como en el original.
+- **El personaje principal no tiene nombre canónico.** En el manual simplemente aparece como "Protagonista".
 - **Nombres propios en su forma occidental** (Lambard, Milena, Mahavira, Schneefort). Los nombres de lugar formados por
   palabras inglesas se traducen (Paso de las Nubes, las Cumbres Oscuras).
-- **Tratamiento:** «usted» con desconocidos, tenderos, sacerdotes y nobles; «tú» con amigos, familia, niños y enemigos.
 - **Abreviaturas de la pantalla de estado:** FUE (fuerza), POD (poder), PV (puntos de vida), INT (inteligencia), DES (destreza), PM (puntos de magia), NM (nivel de magia).
 - **Formas cortas:** cada nombre tiene un espacio fijo en el disco, y algunos nombres de las listas usan una forma corta.
+  En los combates, los estados usan cinco letras: CAÍDO, HECHZ (hechizado), PARAL (paralizado), PETRF (petrificado)
+  y SUEÑO.
+- **Memoria del programa:** se reorganiza la memoria del programa de la introducción para dar espacio a la traducción
+  y a los subtítulos, así como a las rutinas mejoradas.
 
 ## Créditos
 
