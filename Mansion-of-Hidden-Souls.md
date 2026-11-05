@@ -8,10 +8,10 @@ con voces. Esta traducción pone subtítulos en español a todas las voces, con 
 versión estadounidense sigue el doblaje inglés y el de la versión japonesa sigue las voces japonesas.
 
 - **Título en español:** *Mansión de las Almas Ocultas*
-- **Versión:** 1.0
+- **Versión:** 1.1
 - **Estado:** traducción completa
-- **Descarga (versión estadounidense):** [Mansion-of-Hidden-Souls-MegaCD-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/releases/download/mansion-of-hidden-souls-mega-cd-v1.0/Mansion-of-Hidden-Souls-MegaCD-T-Es-v1.0.zip)
-- **Descarga (versión japonesa):** [Yumemi-Yakata-no-Monogatari-MegaCD-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/releases/download/mansion-of-hidden-souls-mega-cd-v1.0/Yumemi-Yakata-no-Monogatari-MegaCD-T-Es-v1.0.zip)
+- **Descarga (versión estadounidense):** [Mansion-of-Hidden-Souls-MegaCD-T-Es-v1.1.zip](https://github.com/vorvek/Vorvek.LocTraducciones/releases/download/mansion-of-hidden-souls-mega-cd-v1.1/Mansion-of-Hidden-Souls-MegaCD-T-Es-v1.1.zip)
+- **Descarga (versión japonesa):** [Yumemi-Yakata-no-Monogatari-MegaCD-T-Es-v1.1.zip](https://github.com/vorvek/Vorvek.LocTraducciones/releases/download/mansion-of-hidden-souls-mega-cd-v1.1/Yumemi-Yakata-no-Monogatari-MegaCD-T-Es-v1.1.zip)
 
 ![Introducción (versión estadounidense)](images/mansion-usa-intro.png)
 ![Introducción (versión japonesa)](images/mansion-ja-intro.png)
@@ -55,7 +55,6 @@ Los archivos `LEEME.txt` de los .zip tienen las instrucciones completas y las su
 - **Nombres:** el parche de la versión estadounidense conserva el nombre del doblaje inglés: el protagonista se llama
   Jonathan. En la versión japonesa nadie dice el nombre del protagonista, y su hermana lo llama «hermano».
 - **Tratamiento:** los habitantes de la mansión tratan de «tú» al protagonista, cada uno con su forma de hablar.
-- **Dos voces en un subtítulo:** cuando dos personajes hablan en un mismo subtítulo, cada línea empieza con una raya.
 - **La pista del acertijo (versión estadounidense):** en inglés, la pista de una puerta habla del número que rima con
   *key* (*three*, tres). La rima no funciona en español, así que el subtítulo habla del número que rima con «revés».
   La solución es el mismo número.
