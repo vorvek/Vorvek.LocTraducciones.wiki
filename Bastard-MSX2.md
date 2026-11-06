@@ -8,7 +8,6 @@ juego salió con un texto en inglés muy deficiente y con varios errores de prog
 todo el texto en inglés y restaura el contenido que estaba en el código pero no funcionaba. El juego sigue
 en inglés.
 
-- **Título en español:** *Bastard*
 - **Versión:** 1.0
 - **Estado:** retraducción al inglés y restauración
 - **Descarga:** [Bastard-MSX2-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/bastard-msx2/Bastard-MSX2-v1.0.zip)
