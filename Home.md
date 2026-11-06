@@ -23,4 +23,12 @@ Parches y traducciones al español para juegos clásicos.
 | Vampir: Kyuuketsuki Densetsu<br><i>Vampir: La leyenda del vampiro</i> | PlayStation | Traducción completa | [Vampir: Kyuuketsuki Densetsu](Vampir-Kyuuketsuki-Densetsu) |
 | Yuuyami Doori Tankentai<br><i>La Patrulla del Ocaso</i> | PlayStation | Traducción completa | [Yuuyami Doori Tankentai](Yuuyami-Doori-Tankentai) |
 
+## Other translations and patches
+
+Parches que no traducen al español. / Patches that do not translate into Spanish.
+
+| Juego / Game | Sistema / System | Estado / Status | Página / Page |
+|---|---|---|---|
+| Bastard<br><i>Bastard</i> | MSX2 | Retraducción al inglés y restauración / English retranslation and restoration | [Bastard](Bastard-MSX2) |
+
 Los parches están en las carpetas del repositorio y en la sección de *Releases*. No incluyen el juego: necesitas tus propias copias. En general, para las releases de este repositorio se utilizan imágenes de Redump.org y ROMs No-Intro.
