@@ -5,7 +5,6 @@ solo salió en Japón para Sega Saturn. La versión para PC con Windows 3.1 se l
 mismo contenido, con voces en inglés. El juego se cuenta casi todo con voces y vídeo, sin texto en pantalla: esta
 traducción pone subtítulos en español a todas las voces, en las dos versiones, con un mismo guion.
 
-- **Título en español:** *Horror Tour*
 - **Versión:** 1.0
 - **Estado:** traducción completa
 - **Descarga (Sega Saturn, versión 1.004):** [Horror-Tour-Saturn-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/releases/download/horror-tour-saturn-pc-v1.0/Horror-Tour-Saturn-T-Es-v1.0.zip)

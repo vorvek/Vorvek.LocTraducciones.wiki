@@ -5,7 +5,6 @@ salió en Japón. El jugador manda un HIGH-MACS de la Legión Extranjera Japones
 África en 2015 y sigue por Rusia y China. Antes de cada misión del modo escenario, la unidad escucha las noticias en una
 emisora enemiga, y estas escenas de radio cuentan buena parte de la historia.
 
-- **Título en español:** *Gungriffon II*
 - **Versión:** 1.0
 - **Estado:** traducción completa
 - **Descarga:** [Gungriffon-II-Saturn-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/releases/download/gungriffon-ii-saturn-v1.0/Gungriffon-II-Saturn-T-Es-v1.0.zip)

@@ -6,7 +6,6 @@ casa no los deja salir. Cada uno de los cinco personajes lleva una herramienta p
 definitivos y el final cambia según cuántos sobreviven. El juego solo salió en Japón; este parche lo traduce al
 español desde el japonés.
 
-- **Título en español:** *Sweet Home*
 - **Versión:** 1.0
 - **Estado:** traducción completa
 - **Descarga:** [Sweet-Home-NES-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/sweet-home-nes/Sweet-Home-NES-T-Es-v1.0.zip)

@@ -23,7 +23,7 @@ en inglés.
 - **Fuente:** se mantiene la letra gótica original y se redibujaron las letras que no se leían bien (T, I, H,
   K, A, F y L). Se añadieron el apóstrofo, la coma y el punto, que la fuente no tenía.
 - **Jefe restaurado:** el guardián del CAT'S EYE nunca aparecía porque el mapa tenía otra habitación en su
-  lugar. Ahora aparece y defiende el objeto.
+  lugar. Ahora aparece y defiende el objeto: el CAT'S EYE solo aparece cuando se vence al guardián.
 - **Efectos de objetos** que describe el manual y que no estaban programados:
   - **HOLY CLOTH** (antes GOD CLOTH): protege de las botellas de veneno que sueltan los enemigos.
   - **BIBLE** (la iglesia la entrega al nivel 5): hace falta para vestir la HOLY CLOTH, para empuñar la espada
@@ -52,7 +52,7 @@ llegar a la segunda ciudad). Se publicó en su blog:
 | Archivo | Tamaño | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|---|
 | `XAIN720-FX3.DSK` (original) | 737.280 bytes | `ee63ade2` | `1de75d07ab819e7dba84ca951f7d5ff3` | `a9baee24e8e52cf84f08bda8e25bc452c76aa5fe` |
-| Resultado | 737.280 bytes | `6bfe0035` | `52239eb3d5cd99a88d338b43fb336c84` | `e68ddf39aee4cc72387781a6b79475b7de2ac610` |
+| Resultado | 737.280 bytes | `b6a44253` | `378cb25b44d9da08e6d32a4675ede889` | `5e30ab57a1deaec29e1d211def6c2056b25060f8` |
 
 1. Aplica `XAIN720-FX3 [Vorvek.Loc v1.0].xdelta` con xdelta UI, Delta Patcher,
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o
@@ -93,7 +93,7 @@ the code but did not work.
 - **Font:** the original blackletter font stays; the letters that were hard to read were redrawn (T, I, H, K,
   A, F and L). An apostrophe, a comma and a period were added; the font had none.
 - **Restored boss:** the guardian of the CAT'S EYE never appeared, because the map had another room in its
-  place. It now appears and guards the item.
+  place. It now appears and guards the item: the CAT'S EYE appears only when the guardian is defeated.
 - **Item effects** that the manual describes but that were never programmed:
   - **HOLY CLOTH** (was GOD CLOTH): protects against the poison bottles that enemies drop.
   - **BIBLE** (the church gives it at level 5): needed to wear the HOLY CLOTH, to wield the sword BASTARD and
