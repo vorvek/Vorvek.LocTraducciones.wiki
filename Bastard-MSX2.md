@@ -67,9 +67,9 @@ El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 
 - El juego no tiene desgaste de equipo: la tienda de reparaciones no repara nada. Su texto es ahora una broma
   sobre eso.
-- El zafiro (SAPPHIRE) es el objeto que dejan los enemigos y que se convierte en oro.
+- El zafiro (SAPPHIRE) del manual son los objetos que dejan los enemigos y parecen monedas de oro en lugar de gemas.
 - Las salas oscuras se ven con el CAT'S EYE; el sótano se ilumina con el GLOW MOSS (antes EMIT MOSS).
-- La segunda ciudad tiene la única tienda de cascos, escudos y armaduras.
+- La segunda ciudad tiene la única tienda de cascos, escudos y armaduras. Se puede cambiar de menú con izquierda/derecha.
 - Volcado y corrección de la segunda ciudad: [FX](https://msxfx.blogspot.com/).
 
 ---
@@ -126,7 +126,7 @@ The `LEEME.txt` file in the .zip has full instructions in Spanish and English.
 ### Notes
 
 - The game has no equipment wear: the repair shop repairs nothing. Its text is now a joke about that.
-- The SAPPHIRE is the item that enemies drop and that turns into gold.
+- The manual's SAPPHIRE is the item that enemies drop and is shaped like a gold coin instead of a gemstone.
 - Dark rooms can be seen with the CAT'S EYE; the basement is lit by the GLOW MOSS (was EMIT MOSS).
-- The second town has the only shop for helms, shields and armor.
+- The second town has the only shop for helms, shields and armor. You can switch the presented item list with left/right.
 - Dump and second-town fix: [FX](https://msxfx.blogspot.com/).
