@@ -7,7 +7,7 @@ un sitio a una hora determinada, y las pistas dicen quién, dónde y cuándo.
 
 - **Versión:** 1.0
 - **Estado:** traducción completa
-- **Descarga:** [Mizzurna Falls (Japan) [T-Es Vorvek.Loc v1.0].zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/mizzurna-falls-ps1/Mizzurna%20Falls%20(Japan)%20%5BT-Es%20Vorvek.Loc%20v1.0%5D.zip)
+- **Descarga:** [Mizzurna-Falls-PS1-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/mizzurna-falls-ps1/Mizzurna-Falls-PS1-T-Es-v1.0.zip)
 
 ![Título](images/mizzurna-titulo.png)
 
