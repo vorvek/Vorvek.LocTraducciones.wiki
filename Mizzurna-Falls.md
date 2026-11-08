@@ -15,8 +15,7 @@ un sitio a una hora determinada, y las pistas dicen quién, dónde y cuándo.
 
 - **Traducción nueva desde el japonés** de todo el texto: diálogos, escenas, llamadas de teléfono, la radio,
   descripciones de objetos, el cuaderno de Matthew (fichas de los personajes y lista de teléfonos), rótulos del mapa,
-  cartas del restaurante y del bar, preguntas, elecciones y mensajes del sistema. La traducción conserva cada pista
-  con exactitud: horas, días, lugares, nombres y objetos.
+  cartas del restaurante y del bar, preguntas, elecciones y mensajes del sistema.
 - **Fuente nueva de ancho variable**, dibujada para este juego, en negrita para que se lea bien en un televisor, con
   acentos, ñ, ü, ¿, ¡ y « ». Las líneas de diálogo usan todo el ancho del cuadro de texto.
 - **Compresión del texto:** el texto en español ocupa mucho más que el japonés y el juego carga cada zona entera en
@@ -26,7 +25,7 @@ un sitio a una hora determinada, y las pistas dicen quién, dónde y cuándo.
   fecha y días de la semana del reloj, fin del juego y los rótulos con los nombres de los retratos.
 - **Vídeos:** los textos japoneses del vídeo del prólogo y del vídeo de demostración de la pantalla de título ahora
   están en español.
-- **Subtítulos de la canción:** la canción «Eternal» lleva subtítulos en español cuando suena dentro del juego (la
+- **Subtítulos de la canción:** la canción «Eternal» está subtitulada cuando suena dentro del juego (la
   radio, el Bar Wolves y otras escenas).
 
 ![Diálogo](images/mizzurna-dialogo.png)
@@ -56,20 +55,14 @@ las instrucciones completas y las sumas de control.
 
 ## Notas de traducción
 
-- **Un error del original, corregido:** cuando Matthew le enseña a Steve Rowland el sobre de Cohen, el japonés dice
-  que el sobre es de Hudson (ハドソン); todas las demás líneas y el propio objeto dicen Cohen. En español dice Cohen.
-  Las dos traducciones al inglés también lo corrigen, sin avisar.
+- **Un error corregido del original:** cuando Matthew le enseña a Steve el sobre de Cohen, el japonés dice que el sobre es 
+  de Hudson (ハドソン); todas las demás líneas y el propio objeto dicen Cohen. En esta traducción, dice Cohen también.
 - **Nombres:** siguen su forma inglesa habitual cuando la grafía latina del propio juego es rara (Lorraine, Samuel,
-  Liz, Hudson Lang, Morgan Stein). Un nombre que aparece en un cartel del pueblo conserva la grafía del cartel
-  (Hospital Grouver; Lorraine Heinds). Los rótulos de los retratos se han redibujado con esos nombres.
-- **Inglés del pueblo:** el juego transcurre en un pueblo de montaña de Estados Unidos. Los carteles, documentos y
-  demás textos en inglés que forman parte del pueblo se mantienen en inglés, como en el original. La hora sigue en
-  formato AM/PM.
-- **Registro:** español de España, sin tratamientos japoneses, con el registro de cada personaje.
-- **La canción:** «Eternal» se canta en inglés y se mantiene así; los subtítulos traducen la letra inglesa. Algunos
-  vídeos citan versos de la canción en japonés, y esas citas traducen el texto japonés, así que pueden variar un poco
+  Liz, Hudson Lang, Morgan Stein). Si un nombre aparece en un cartel del pueblo, conserva la grafía del cartel
+  (Hospital *Grouver*; Lorraine *Heinds*). Los rótulos de los retratos se han redibujado con esos nombres.
+- **«Eternal» (el TEMAZO):** los subtítulos traducen la letra inglesa (la que suena en el juego). Algunos vídeos 
+  citan versos de la canción en japonés, y esas citas traducen el texto japonés, así que hay un par que varían un poco
   respecto a los subtítulos.
-- **Créditos finales:** el vídeo de los créditos finales se deja como está, sin subtítulos.
 
 ## Créditos
 
