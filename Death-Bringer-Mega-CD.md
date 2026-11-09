@@ -5,9 +5,9 @@ de 1988 para PC-9801 que tuvo un lanzamiento limitado a Japón. El protagonista,
 se enfrenta a los Caballeros de Diga y al libro sagrado de las tinieblas que da nombre al juego.
 
 - **Título en español:** *Death Bringer - El Caballero de la Oscuridad*
-- **Versión:** 1.1
+- **Versión:** 1.2
 - **Estado:** traducción completa y mejoras
-- **Descarga:** [Death-Bringer-MegaCD-T-Es-v1.1.zip](https://github.com/vorvek/Vorvek.LocTraducciones/releases/download/death-bringer-mega-cd-v1.1/Death-Bringer-MegaCD-T-Es-v1.1.zip)
+- **Descarga:** [Death-Bringer-MegaCD-T-Es-v1.2.zip](https://github.com/vorvek/Vorvek.LocTraducciones/releases/download/death-bringer-mega-cd-v1.2/Death-Bringer-MegaCD-T-Es-v1.2.zip)
 
 ![Introducción](images/deathbringer-mcd-subtitulos.png)
 ![Pantalla del nombre](images/deathbringer-mcd-nombre.png)
@@ -58,6 +58,157 @@ pistas de audio (02 a 14) no cambian. Necesitas una copia que coincida con Redum
 3. Deja las pistas de audio como están, en la misma carpeta.
 
 El archivo `LEEME.txt` del .zip tiene las instrucciones completas y las sumas de control.
+
+## Nombres del juego
+
+Cada nombre tiene un espacio fijo en el disco, y algunas listas tienen columnas estrechas. Por eso algunos nombres usan
+una forma corta. Estas tablas dan el nombre japonés, lo que significa y el nombre que se ve en cada pantalla.
+
+<details>
+<summary>Ver las tablas (contienen spoilers)</summary>
+
+### Hechizos (29)
+
+El juego tiene dos listas de hechizos con nombres propios: la del campamento y las tiendas (con kanji) y la de combate
+(con kana). «Clase», «PM» y «Uso» salen de los datos de cada hechizo en el disco: *Libre* = en cualquier momento,
+*Pelea* = solo en combate, *Acampa* = solo en el campamento. El efecto sale del código del juego. Muchos hechizos que
+ponen un estado a los enemigos (sueño, silencio, piedra...) no hacen nada: el juego guarda el estado, pero el combate
+no lo usa nunca. Es un fallo del juego original y el parche no lo cambia.
+
+| Japonés (significado) | Campamento y tiendas | Combate | Clase | PM | Uso | Efecto |
+|---|---|---|---|---|---|---|
+| 雷撃 («golpe de rayo») | Rayo | Rayo | Aire | 12 | Pelea | Daño. |
+| 魔法の矢 («flecha mágica») | D.mágico | D.mágico | Aire | 7 | Pelea | Daño. |
+| 静寂 («silencio») | Silencio | Silencio | Aire | 15 | Pelea | No hace nada. |
+| 姿を消す («hacer desaparecer») | Ocultar | Ocultar | Aire | 6 | Pelea | No hace nada. |
+| 爆燃 («deflagración») | Fogonazo | Fogonazo | Fuego | 15 | Pelea | Daño. |
+| 火球 («bola de fuego») | B. ígnea | B. ígnea | Fuego | 7 | Pelea | Daño. |
+| 炎の盾 («escudo de llamas») | Égida | Égida | Fuego | 6 | Pelea | Daño. |
+| 太陽の光 («luz del sol») | Luz sol | Luz sol | Fuego | 8 | Pelea | No hace nada. |
+| 流星雨 («lluvia de meteoros») | Meteoros | Meteoros | Tierra | 9 | Pelea | Daño. |
+| 石化 («petrificación») | Petrif. | Petrif. | Tierra | 9 | Pelea | No hace nada. |
+| 地縛 («atar a la tierra») | Atadura | Atadura | Tierra | 8 | Pelea | No hace nada. |
+| 石化解除 («deshacer la petrificación») | Despetr. | Despetr. | Tierra | 10 | Libre | Quita la petrificación a un compañero. |
+| 吹雪 («ventisca») | Nevada | Nevada | Agua | 15 | Pelea | Daño. |
+| 氷の剣 («espada de hielo») | Glacial | Glacial | Agua | 7 | Pelea | Daño. |
+| 睡眠誘発 («provocar el sueño») | Sueño | Sueño | Agua | 8 | Pelea | No hace nada. |
+| 招霧 («llamar a la niebla») | Niebla | Niebla | Agua | 7 | Pelea | No hace nada. |
+| 魅了 («encantar») | Embrujo | Embrujo | Mente | 8 | Pelea | No hace nada. |
+| 恐慌誘発 («provocar el pánico») | Pánico | Pánico | Mente | 8 | Pelea | No hace nada. |
+| 精神を癒す («curar la mente») | Serenar | Serenar | Mente | 5 | Pelea | Devuelve el juicio a un compañero. |
+| 覚醒 («despertar») | Avivar | Avivar | Mente | 3 | Pelea | Despierta a un compañero. |
+| 傷を癒す («curar las heridas»); combate: ＨＰかいふく, «recuperar PV» | C.herid. | C.herid. | Gaia | 5 | Libre | Recupera vida (nivel de magia + 6). |
+| 完全治癒 («curación completa»); combate: ＨＰぜんかい, «PV al máximo» | Sanación | Sanación | Gaia | 25 | Libre | Todo el grupo recupera toda la vida. |
+| 毒を癒す («curar el veneno») | C.veneno | C.veneno | Gaia | 5 | Libre | Quita el veneno. |
+| マヒを癒す («curar la parálisis») | C.parál. | C.parál. | Gaia | 5 | Pelea | Quita la parálisis (y otros estados). |
+| 死者の蘇生 («resucitar a los muertos») | Revivir | Revivir | Gaia | 30 | Acampa | Resucita a un compañero con toda la vida. |
+| 体力を奪う («robar la fuerza vital»); combate: ＨＰをうばう, «robar PV» | R. vida | R. vida | Vida | 10 | Pelea | No hace nada. |
+| 精神を乱す («trastornar la mente»); combate: ＭＰをうばう, «robar PM» | Aturdir | Robar MP | Vida | 10 | Pelea | No hace nada. |
+| 不死性解除 («anular la inmortalidad»); combate: のろいをとく, «quitar la maldición» | Purifica | Purifica | Vida | 12 | Pelea | No hace nada. |
+| 死霊を放つ («soltar a los espíritus de los muertos») | Ánimas | Ánimas | Vida | 9 | Pelea | Daño. |
+
+### Objetos, armas y armaduras
+
+Casi todos los nombres japoneses están en katakana y vienen del inglés; la tabla da la palabra inglesa.
+
+| Japonés (origen) | Nombre |
+|---|---|
+| クラブ (*club*) | Garrote |
+| メイス (*mace*) | Maza |
+| ハンドアックス (*hand axe*) | Hacha de mano |
+| スタッフ (*staff*) | Bastón |
+| スターフレイル (*star flail*) | Mangual |
+| ヘビーフレイル (*heavy flail*) | Mayal pesado |
+| ウォーピッケル (*war pick*) | Pico bélico |
+| スピア (*spear*) | Lanza |
+| パルチザン (*partisan*) | Partesana |
+| グレイブ (*glaive*) | Guja |
+| バトルアックス (*battle axe*) | Gran hacha |
+| ダガー (*dagger*) | Daga |
+| ショートソード (*short sword*) | Espada corta |
+| レイピアー (*rapier*) | Estoque |
+| クリック (*kris*) | Kris |
+| ソード (*sword*) | Espada |
+| ホーリーソード (*holy sword*) | Espada sacra |
+| ロングサーベル (*long sabre*) | Sable largo |
+| バスターソード (*bastard sword*) | Espadón |
+| ヒートブレード (*heat blade*) | Hoja ígnea |
+| ショートボウ (*short bow*) | Arco corto |
+| ロングボウ (*long bow*) | Arco largo |
+| スリング (*sling*) | Honda |
+| クロスボウ (*crossbow*) | Ballesta |
+| Ｈ・クロスボウ (*heavy crossbow*) | Gran ballesta |
+| アロー (*arrow*) | Flechas |
+| たいまつ («antorcha») | Tea |
+| ターゲット (*target*) | Rodela |
+| バックラー (*buckler*) | Broquel |
+| ウッドシールド (*wood shield*) | Adarga |
+| ナイトシールド (*knight shield*) | Escudo noble |
+| タワーシールド (*tower shield*) | Pavés |
+| レザーアーマー (*leather armour*) | Cota de piel |
+| スケールメール (*scale mail*) | Loriga |
+| Ｄ・ブレスト (*demi breast*) | Medio peto |
+| ブレストアーム (*breast armour*) | Peto |
+| ラメラー (*lamellar*) | Cota lamelar |
+| チェーンメール (*chain mail*) | Cota de malla |
+| Ｄ・プレイト (*demi plate*) | Media coraza |
+| プレイトメール (*plate mail*) | Coraza |
+| ナイトプレイト (*knight plate*) | Arnés entero |
+| ローブ (*robe*) | Túnica |
+| ランタン (*lantern*) | Farol |
+| 牢の鍵 («llave de la celda») | Llave celda |
+| ガレイク・Ｒ (*Galeik ring*) | An. Galeik |
+| ダーク・Ｒ (*dark ring*) | An. oscuro |
+| リュガ・Ｒ (*Ryuga ring*) | Anillo Ryuga |
+| ウィンド・Ｒ (*wind ring*) | An. viento |
+| ファイヤ・Ｒ (*fire ring*) | Anillo fuego |
+| アース・Ｒ (*earth ring*) | An. tierra |
+| ウォーター・Ｒ (*water ring*) | Anillo agua |
+
+### Habilidades
+
+| Japonés (significado) | Nombre |
+|---|---|
+| 戦鎚 («martillo de guerra») | Almádena |
+| 両手用戦鎚 («martillo de guerra a dos manos») | Almádena |
+| 連接戦鎚 («martillo articulado») | Mangual |
+| 細身剣 («espada fina») | Estoque |
+| 剣 («espada») | Espada |
+| 両手用剣 («espada a dos manos») | Espadón |
+| 弓 («arco») | Arco |
+| 石弓 («ballesta») | Ballesta |
+| 小型盾 («escudo pequeño») | Esc. pq. |
+| 大型盾 («escudo grande») | Esc. gr. |
+| 部分装甲 («armadura parcial») | Media arm. |
+| 完全装甲 («armadura completa») | Arm.entera |
+| 鍵開け («abrir cerraduras») | Ganzúa |
+| 格闘 («lucha») | Lucha |
+
+### Escuelas de magia
+
+| Japonés (significado) | Nombre |
+|---|---|
+| 風系魔法 («magia del viento») | Aire |
+| 火系魔法 («magia del fuego») | Fuego |
+| 土系魔法 («magia de la tierra») | Tierra |
+| 水系魔法 («magia del agua») | Agua |
+| 精神系魔法 («magia del espíritu») | Mente |
+| 自然系魔法 («magia de la naturaleza») | Gaia |
+| 生死系魔法 («magia de la vida y la muerte») | Vida |
+
+### Compañeros
+
+Los diálogos, los mensajes de combate y la hoja de estado usan el nombre completo.
+
+| Nombre completo | Forma corta | Dónde se ve la forma corta |
+|---|---|---|
+| Sumerogi | Sumero | Ventana del grupo en combate |
+| Laraarcas | Lara | Ventana del grupo en combate |
+| Zenosbalf | Zenos | Ventana del grupo en combate |
+| Arionora | Arion | Ventana del grupo en combate |
+
+</details>
+
 
 ## Notas de traducción
 
