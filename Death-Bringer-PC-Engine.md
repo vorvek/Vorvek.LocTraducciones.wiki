@@ -88,7 +88,7 @@ descripción del manual japonés del juego. La columna «Código» dice qué hac
 PC Engine, con el parche 1.1:
 
 - **Nivel:** el nivel del lanzador en la escuela del hechizo. El daño de un hechizo es «base + factor × nivel».
-  Algunos enemigos resisten un tipo de daño o no lo sufren.
+  Cada enemigo tiene una resistencia a cada elemento (ver «Resistencias de los enemigos», más abajo).
 - **Probabilidad:** los hechizos de daño y de estado pueden fallar.
 - **MP:** si el lanzador no tiene MP suficientes, el hechizo sale igual y después el lanzador cae desmayado.
 - **Juego original:** en el port de PC Engine sin parche, once hechizos solo mostraban su animación (ver
@@ -124,12 +124,75 @@ PC Engine, con el parche 1.1:
 | 毒を癒す («curar el veneno») | Curar veneno | C. veneno | Gaia | 5 | Neutraliza el veneno del cuerpo. | Quita el veneno. |
 | マヒを癒す («curar la parálisis») | Curar parálisis | C. parál. | Gaia | 5 | Devuelve a la normalidad un cuerpo paralizado. | Quita la parálisis. |
 | 死者の蘇生 («resucitar a los muertos») | Resucitar | Resucitar | Gaia | 0 | Devuelve el alma de un muerto a su cuerpo. | Solo fuera de combate. Devuelve la vida a un compañero muerto y sus atributos a su valor normal. No le devuelve vida ni MP: hay que descansar. |
-| 体力を奪う («robar la fuerza vital») | Robar vida | R. vida | Vida | 10 | Debilita al enemigo. | Enemigo: su ataque y su puntería bajan a 1 hasta el final del combate. Compañero: sus atributos bajan a 1, y su vida y su magia, a 4 como máximo (Curar heridas los devuelve). |
+| 体力を奪う («robar la fuerza vital») | Robar vida | R. vida | Vida | 10 | Debilita al enemigo. | Puede fallar según la resistencia del enemigo (en X68000 no falla nunca y además deja la vida máxima del objetivo en 4). Enemigo: su ataque y su puntería bajan a 1 hasta el final del combate. Compañero: sus atributos bajan a 1, y su vida y su magia, a 4 como máximo (Curar heridas los devuelve). |
 | 精神を乱す («trastornar la mente») | Aturdir | Aturdir | Vida | 10 | Trastorna la mente del enemigo y le quita poder mágico. | Quita MP: 3 + 0,5 × nivel. Un compañero que se queda sin MP cae desmayado. |
 | 不死性解除 («anular la inmortalidad») | Exorcismo | Exorcismo | Vida | 12 | Destruye a un enemigo de cuerpo inmortal. | Daño: 255 a los muertos vivientes. A los demás enemigos no les hace nada. |
 | 死霊を放つ («soltar a los espíritus de los muertos») | Ánimas | Ánimas | Vida | 9 | Invoca espíritus de muertos y los lanza al enemigo. | Puede matar al objetivo al instante. |
 
 En las listas de las tiendas, «Curar parálisis» se ve como «Curar parál.».
+
+### Resistencias de los enemigos
+
+Cada hechizo tiene un elemento, y cada enemigo, un porcentaje para cada elemento (tabla del disco):
+
+- **Hechizos de daño** (y Aturdir): el hechizo hace ese porcentaje de su daño. Con 0, no le hace nada.
+- **Hechizos de estado** (y Robar vida): el porcentaje es la probabilidad base de que el estado entre; la esquiva del
+  enemigo la baja un poco. Con 0, el enemigo es inmune.
+- Los hechizos de apoyo (curas, Ocultar, Serenar, Avivar, Resucitar) no usan esta tabla.
+
+Columnas: **Rayo**; **Dardo** (Dardo mágico); **Lluvia** (Lluvia estelar); **Fuego** (Explosión, Bola ígnea,
+Égida); **Nevada**; **Hielo** (Hoja de hielo); **Luz** (Luz solar); **Mente** (Sueño, Niebla, Embrujo, Pánico);
+**Tierra** (Silencio, Petrificar, Atadura); **Vida** (Robar vida, Aturdir, Ánimas); **Exorc.** (Exorcismo).
+
+| Enemigo | Rayo | Dardo | Lluvia | Fuego | Nevada | Hielo | Luz | Mente | Tierra | Vida | Exorc. |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Banshee | 80 | 30 | 20 | 40 | 30 | 50 | 100 | 100 | 0 | 40 | 100 |
+| Murciélago | 90 | 60 | 100 | 90 | 90 | 70 | 0 | 100 | 100 | 100 | 0 |
+| Cab. de Diga | 60 | 60 | 80 | 80 | 80 | 50 | 0 | 100 | 100 | 80 | 0 |
+| Guerrero Diga | 100 | 100 | 100 | 100 | 100 | 100 | 0 | 100 | 100 | 90 | 0 |
+| Cab. blanco | 100 | 100 | 100 | 100 | 100 | 100 | 0 | 100 | 100 | 90 | 0 |
+| Elfo oscuro | 100 | 100 | 100 | 100 | 100 | 100 | 0 | 100 | 100 | 90 | 0 |
+| Delf | 100 | 100 | 100 | 100 | 100 | 100 | 0 | 100 | 100 | 90 | 0 |
+| Draconiano | 60 | 60 | 80 | 80 | 80 | 50 | 0 | 100 | 100 | 80 | 0 |
+| Mago Draconia | 100 | 100 | 100 | 100 | 100 | 100 | 0 | 100 | 100 | 90 | 0 |
+| Rey Draconia | 100 | 100 | 100 | 100 | 100 | 100 | 0 | 100 | 100 | 90 | 0 |
+| Guardia real | 60 | 60 | 80 | 80 | 80 | 50 | 0 | 100 | 100 | 80 | 0 |
+| Gárgola | 20 | 10 | 20 | 50 | 40 | 40 | 0 | 0 | 0 | 20 | 0 |
+| Necrófago | 80 | 30 | 20 | 40 | 30 | 50 | 100 | 100 | 0 | 40 | 100 |
+| Serpiente | 100 | 80 | 100 | 100 | 100 | 90 | 0 | 100 | 100 | 80 | 0 |
+| Sanguijuela | 100 | 80 | 100 | 100 | 100 | 90 | 0 | 100 | 100 | 80 | 0 |
+| Jefe guardia | 60 | 60 | 80 | 80 | 80 | 50 | 0 | 100 | 100 | 80 | 0 |
+| Guardia | 100 | 100 | 100 | 100 | 100 | 100 | 0 | 100 | 100 | 90 | 0 |
+| Ninja | 40 | 20 | 20 | 20 | 20 | 20 | 0 | 0 | 0 | 30 | 0 |
+| Kunoichi | 40 | 20 | 20 | 20 | 20 | 20 | 0 | 0 | 0 | 30 | 0 |
+| Orco guerrero | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 0 |
+| Rey orco | 80 | 70 | 90 | 100 | 100 | 60 | 100 | 100 | 100 | 90 | 0 |
+| Orco | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 0 |
+| Gran rata | 90 | 60 | 100 | 90 | 90 | 70 | 0 | 100 | 100 | 100 | 0 |
+| Sombra | 80 | 30 | 20 | 40 | 30 | 50 | 100 | 100 | 0 | 40 | 100 |
+| Limo | 40 | 20 | 20 | 100 | 80 | 30 | 0 | 0 | 100 | 30 | 0 |
+| Limo oxidante | 40 | 20 | 20 | 100 | 80 | 30 | 0 | 0 | 100 | 30 | 0 |
+| Gran araña | 100 | 80 | 100 | 100 | 100 | 90 | 0 | 100 | 100 | 80 | 0 |
+| Ratero | 100 | 100 | 100 | 100 | 100 | 100 | 0 | 100 | 100 | 90 | 0 |
+| Trífido | 100 | 80 | 100 | 100 | 100 | 90 | 0 | 100 | 100 | 80 | 0 |
+| Lobo | 90 | 60 | 100 | 90 | 90 | 70 | 0 | 100 | 100 | 100 | 0 |
+| Bandolero | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 0 |
+| Ladrón | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 0 |
+| Dragón rojo | 60 | 80 | 70 | 10 | 60 | 70 | 0 | 0 | 0 | 50 | 0 |
+| Dragón azul | 10 | 80 | 70 | 60 | 60 | 70 | 0 | 0 | 0 | 50 | 0 |
+| Dragón dorado | 40 | 70 | 60 | 40 | 40 | 60 | 0 | 0 | 0 | 40 | 0 |
+| Karios | 80 | 60 | 50 | 80 | 80 | 50 | 0 | 100 | 0 | 80 | 0 |
+| Asura | 40 | 40 | 40 | 60 | 30 | 50 | 0 | 0 | 0 | 50 | 0 |
+| Ganesia | 40 | 40 | 40 | 60 | 30 | 50 | 0 | 0 | 0 | 50 | 0 |
+| Gólem de roca | 20 | 10 | 20 | 50 | 40 | 40 | 0 | 0 | 0 | 20 | 0 |
+| Cab. Negro | 20 | 20 | 20 | 40 | 40 | 20 | 0 | 0 | 0 | 30 | 0 |
+| Mahavira | 40 | 20 | 20 | 20 | 20 | 20 | 0 | 0 | 0 | 30 | 0 |
+| Ogro | 100 | 100 | 100 | 100 | 100 | 100 | 0 | 100 | 100 | 90 | 0 |
+| Drag. tortuga | 90 | 60 | 100 | 90 | 90 | 70 | 0 | 100 | 100 | 100 | 0 |
+| Grifo | 80 | 60 | 50 | 80 | 80 | 50 | 0 | 100 | 0 | 80 | 0 |
+| Digatos | 40 | 10 | 20 | 20 | 10 | 20 | 0 | 0 | 0 | 10 | 0 |
+| Ídolo maligno | 20 | 10 | 20 | 50 | 40 | 40 | 0 | 0 | 0 | 20 | 0 |
+
 
 ### Objetos, armas y armaduras
 
