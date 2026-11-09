@@ -42,7 +42,7 @@ Necesitas una copia que coincida con Redump: *Mizzurna Falls (Japan)*, SLPS-0178
 | Archivo | CRC32 | SHA-1 | Tamaño |
 |---|---|---|---|
 | Original: `Mizzurna Falls (Japan).bin` | `a87f3497` | `c49b2a1203831165e63e1129cfe413d4d23d7656` | 399.701.232 bytes |
-| Resultado: `Mizzurna Falls (Japan) [T-Es].bin` | `0fd669ea` | `5a6dbdc52294eecbf2dfba178ee9bc39667138fc` | 422.287.488 bytes |
+| Resultado: `Mizzurna Falls (Japan) [T-Es].bin` | `5b6d62de` | `6eadc4f975ddd71d2fde9b51dcc3c27ad0b9d53a` | 422.287.488 bytes |
 
 1. Aplica el parche `Mizzurna Falls (Japan) [T-Es Vorvek.Loc v1.0].xdelta` con xdelta UI, Delta Patcher,
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o `xdelta3 -d -s original.bin parche.xdelta nuevo.bin`.
