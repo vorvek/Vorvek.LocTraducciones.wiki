@@ -5,9 +5,9 @@ de 1988 para PC-9801 que tuvo un lanzamiento limitado a Japón. El protagonista,
 se enfrenta a los Caballeros de Diga y al libro sagrado de las tinieblas que da nombre al juego.
 
 - **Título en español:** *Death Bringer - El Caballero de la Oscuridad*
-- **Versión:** 1.2
+- **Versión:** 1.3
 - **Estado:** traducción completa y mejoras
-- **Descarga:** [Death-Bringer-MegaCD-T-Es-v1.2.zip](https://github.com/vorvek/Vorvek.LocTraducciones/releases/download/death-bringer-mega-cd-v1.2/Death-Bringer-MegaCD-T-Es-v1.2.zip)
+- **Descarga:** [Death-Bringer-MegaCD-T-Es-v1.3.zip](https://github.com/vorvek/Vorvek.LocTraducciones/releases/download/death-bringer-mega-cd-v1.3/Death-Bringer-MegaCD-T-Es-v1.3.zip)
 
 ![Introducción](images/deathbringer-mcd-subtitulos.png)
 ![Pantalla del nombre](images/deathbringer-mcd-nombre.png)
@@ -36,6 +36,9 @@ El port de Mega-CD es bastante mediocre, así que adicionalmente se le ha dado u
   borraban al momento, ¡pero solo a veces!), debajo de los rótulos de lugar.
 - **Diálogos letra a letra:** el texto aparece letra a letra; cualquier botón (A, B, C o Start) muestra la página
   entera. Se han mejorado las rutinas de dibujado de cajas de texto también para que sean algo más fluidas.
+- **Hechizos de estado que funcionan:** en el original, Sueño, Petrificar, Atadura, Embrujo, Pánico, Niebla, Luz
+  solar, Ocultar, Robar vida, Robar PM y Purifica no hacían nada. Ahora tienen efecto (detalles en la tabla de
+  hechizos, más abajo).
 
 ![Diálogo](images/deathbringer-mcd-dialogo.png)
 ![Combate](images/deathbringer-mcd-combate.png)
@@ -71,30 +74,33 @@ una forma corta. Estas tablas dan el nombre japonés, lo que significa y el nomb
 
 El juego tiene dos listas de hechizos con nombres propios: la del campamento y las tiendas (con kanji) y la de combate
 (con kana). «Clase», «PM» y «Uso» salen de los datos de cada hechizo en el disco: *Libre* = en cualquier momento,
-*Pelea* = solo en combate, *Acampa* = solo en el campamento. El efecto sale del código del juego. Muchos hechizos que
-ponen un estado a los enemigos (sueño, silencio, piedra...) no hacen nada: el juego guarda el estado, pero el combate
-no lo usa nunca. Es un fallo del juego original y el parche no lo cambia.
+*Pelea* = solo en combate, *Acampa* = solo en el campamento. El efecto sale del código del juego.
+
+En el juego original, los hechizos que ponen un estado a los enemigos (sueño, piedra, encantamiento...) no hacían
+nada: el juego guardaba el estado, pero el combate no lo usaba nunca. El parche los hace funcionar, con las reglas
+de la versión de X68000 donde es posible: cada enemigo tiene su propia tirada para resistirse, los jefes no se ven
+afectados y el estado dura unos turnos (al azar, más el nivel de magia del lanzador).
 
 | Japonés (significado) | Campamento y tiendas | Combate | Clase | PM | Uso | Efecto |
 |---|---|---|---|---|---|---|
 | 雷撃 («golpe de rayo») | Rayo | Rayo | Aire | 12 | Pelea | Daño. |
 | 魔法の矢 («flecha mágica») | D.mágico | D.mágico | Aire | 7 | Pelea | Daño. |
-| 静寂 («silencio») | Silencio | Silencio | Aire | 15 | Pelea | No hace nada. |
-| 姿を消す («hacer desaparecer») | Ocultar | Ocultar | Aire | 6 | Pelea | No hace nada. |
+| 静寂 («silencio») | Silencio | Silencio | Aire | 15 | Pelea | No hace nada: en Mega-CD los monstruos no usan magia. |
+| 姿を消す («hacer desaparecer») | Ocultar | Ocultar | Aire | 6 | Pelea | El compañero esquiva mejor los ataques (x 1,5). |
 | 爆燃 («deflagración») | Fogonazo | Fogonazo | Fuego | 15 | Pelea | Daño. |
 | 火球 («bola de fuego») | B. ígnea | B. ígnea | Fuego | 7 | Pelea | Daño. |
 | 炎の盾 («escudo de llamas») | Égida | Égida | Fuego | 6 | Pelea | Daño. |
-| 太陽の光 («luz del sol») | Luz sol | Luz sol | Fuego | 8 | Pelea | No hace nada. |
+| 太陽の光 («luz del sol») | Luz sol | Luz sol | Fuego | 8 | Pelea | Los enemigos hacen la mitad de daño. |
 | 流星雨 («lluvia de meteoros») | Meteoros | Meteoros | Tierra | 9 | Pelea | Daño. |
-| 石化 («petrificación») | Petrif. | Petrif. | Tierra | 9 | Pelea | No hace nada. |
-| 地縛 («atar a la tierra») | Atadura | Atadura | Tierra | 8 | Pelea | No hace nada. |
+| 石化 («petrificación») | Petrif. | Petrif. | Tierra | 9 | Pelea | Los enemigos no actúan. |
+| 地縛 («atar a la tierra») | Atadura | Atadura | Tierra | 8 | Pelea | Los enemigos no actúan. |
 | 石化解除 («deshacer la petrificación») | Despetr. | Despetr. | Tierra | 10 | Libre | Quita la petrificación a un compañero. |
 | 吹雪 («ventisca») | Nevada | Nevada | Agua | 15 | Pelea | Daño. |
 | 氷の剣 («espada de hielo») | Glacial | Glacial | Agua | 7 | Pelea | Daño. |
-| 睡眠誘発 («provocar el sueño») | Sueño | Sueño | Agua | 8 | Pelea | No hace nada. |
-| 招霧 («llamar a la niebla») | Niebla | Niebla | Agua | 7 | Pelea | No hace nada. |
-| 魅了 («encantar») | Embrujo | Embrujo | Mente | 8 | Pelea | No hace nada. |
-| 恐慌誘発 («provocar el pánico») | Pánico | Pánico | Mente | 8 | Pelea | No hace nada. |
+| 睡眠誘発 («provocar el sueño») | Sueño | Sueño | Agua | 8 | Pelea | Los enemigos duermen y no actúan; un golpe los despierta. |
+| 招霧 («llamar a la niebla») | Niebla | Niebla | Agua | 7 | Pelea | Los enemigos aciertan la mitad. |
+| 魅了 («encantar») | Embrujo | Embrujo | Mente | 8 | Pelea | Los enemigos atacan a otro monstruo. |
+| 恐慌誘発 («provocar el pánico») | Pánico | Pánico | Mente | 8 | Pelea | Los enemigos no actúan. |
 | 精神を癒す («curar la mente») | Serenar | Serenar | Mente | 5 | Pelea | Devuelve el juicio a un compañero. |
 | 覚醒 («despertar») | Avivar | Avivar | Mente | 3 | Pelea | Despierta a un compañero. |
 | 傷を癒す («curar las heridas»); combate: ＨＰかいふく, «recuperar PV» | C.herid. | C.herid. | Gaia | 5 | Libre | Recupera vida (nivel de magia + 6). |
@@ -102,9 +108,9 @@ no lo usa nunca. Es un fallo del juego original y el parche no lo cambia.
 | 毒を癒す («curar el veneno») | C.veneno | C.veneno | Gaia | 5 | Libre | Quita el veneno. |
 | マヒを癒す («curar la parálisis») | C.parál. | C.parál. | Gaia | 5 | Pelea | Quita la parálisis (y otros estados). |
 | 死者の蘇生 («resucitar a los muertos») | Revivir | Revivir | Gaia | 30 | Acampa | Resucita a un compañero con toda la vida. |
-| 体力を奪う («robar la fuerza vital»); combate: ＨＰをうばう, «robar PV» | R. vida | R. vida | Vida | 10 | Pelea | No hace nada. |
-| 精神を乱す («trastornar la mente»); combate: ＭＰをうばう, «robar PM» | Aturdir | Robar MP | Vida | 10 | Pelea | No hace nada. |
-| 不死性解除 («anular la inmortalidad»); combate: のろいをとく, «quitar la maldición» | Purifica | Purifica | Vida | 12 | Pelea | No hace nada. |
+| 体力を奪う («robar la fuerza vital»); combate: ＨＰをうばう, «robar PV» | R. vida | R. vida | Vida | 10 | Pelea | Los enemigos se quedan sin fuerza: ataque y puntería mínimos. |
+| 精神を乱す («trastornar la mente»); combate: ＭＰをうばう, «robar PM» | Aturdir | Robar MP | Vida | 10 | Pelea | Quita la mitad de los PM a los enemigos y se los da al lanzador. |
+| 不死性解除 («anular la inmortalidad»); combate: のろいをとく, «quitar la maldición» | Purifica | Purifica | Vida | 12 | Pelea | Mata a los muertos vivientes. |
 | 死霊を放つ («soltar a los espíritus de los muertos») | Ánimas | Ánimas | Vida | 9 | Pelea | Daño. |
 
 ### Objetos, armas y armaduras
