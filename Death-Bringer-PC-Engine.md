@@ -82,6 +82,9 @@ PC Engine:
 - **MP:** si el lanzador no tiene MP suficientes, el hechizo sale igual y después el lanzador cae desmayado.
 - **Solo animación:** en el código de combate de esta versión, algunos hechizos solo muestran su animación y no
   cambian nada en la partida.
+- **Un segundo motor de combate:** el disco tiene otro código de combate con más mensajes de estado («magia
+  sellada», «desaparece», «en la bruma», «se debilita», «vuelve en sí», «despierta»). Parece una versión anterior:
+  llama a rutinas que ya no existen en el código del juego y nada lo carga, así que al parecer no se ejecuta nunca.
 
 | Japonés (significado) | Forma larga | Forma corta | Clase | MP | Manual | Código |
 |---|---|---|---|---|---|---|
