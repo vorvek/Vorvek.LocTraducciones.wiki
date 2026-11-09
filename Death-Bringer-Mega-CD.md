@@ -109,7 +109,7 @@ afectados y el estado dura unos turnos (al azar, más el nivel de magia del lanz
 | マヒを癒す («curar la parálisis») | C.parál. | C.parál. | Gaia | 5 | Pelea | Quita la parálisis (y otros estados). |
 | 死者の蘇生 («resucitar a los muertos») | Revivir | Revivir | Gaia | 30 | Acampa | Resucita a un compañero con toda la vida. |
 | 体力を奪う («robar la fuerza vital»); combate: ＨＰをうばう, «robar PV» | R. vida | R. vida | Vida | 10 | Pelea | Los enemigos se quedan sin fuerza: ataque y puntería mínimos. |
-| 精神を乱す («trastornar la mente»); combate: ＭＰをうばう, «robar PM» | Aturdir | Robar MP | Vida | 10 | Pelea | Quita la mitad de los PM a los enemigos y se los da al lanzador. |
+| 精神を乱す («trastornar la mente»); combate: ＭＰをうばう, «robar PM» | Robar PM | Robar PM | Vida | 10 | Pelea | Quita la mitad de los PM a los enemigos y se los da al lanzador. Solo sirve contra enemigos con PM (por ejemplo, ninjas, draconianos, dragones y Mahavira); los demás no tienen. |
 | 不死性解除 («anular la inmortalidad»); combate: のろいをとく, «quitar la maldición» | Purifica | Purifica | Vida | 12 | Pelea | Mata a los muertos vivientes. |
 | 死霊を放つ («soltar a los espíritus de los muertos») | Ánimas | Ánimas | Vida | 9 | Pelea | Daño. |
 
