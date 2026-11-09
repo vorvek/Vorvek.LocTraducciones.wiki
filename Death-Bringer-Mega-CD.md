@@ -5,9 +5,9 @@ de 1988 para PC-9801 que tuvo un lanzamiento limitado a Japón. El protagonista,
 se enfrenta a los Caballeros de Diga y al libro sagrado de las tinieblas que da nombre al juego.
 
 - **Título en español:** *Death Bringer - El Caballero de la Oscuridad*
-- **Versión:** 1.0
+- **Versión:** 1.1
 - **Estado:** traducción completa y mejoras
-- **Descarga:** [Death-Bringer-MegaCD-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/releases/download/death-bringer-mega-cd-v1.0/Death-Bringer-MegaCD-T-Es-v1.0.zip)
+- **Descarga:** [Death-Bringer-MegaCD-T-Es-v1.1.zip](https://github.com/vorvek/Vorvek.LocTraducciones/releases/download/death-bringer-mega-cd-v1.1/Death-Bringer-MegaCD-T-Es-v1.1.zip)
 
 ![Introducción](images/deathbringer-mcd-subtitulos.png)
 ![Pantalla del nombre](images/deathbringer-mcd-nombre.png)
@@ -65,9 +65,12 @@ El archivo `LEEME.txt` del .zip tiene las instrucciones completas y las sumas de
 - **Nombres propios en su forma occidental** (Lambard, Milena, Mahavira, Schneefort). Los nombres de lugar formados por
   palabras inglesas se traducen (Paso de las Nubes, las Cumbres Oscuras).
 - **Abreviaturas de la pantalla de estado:** FUE (fuerza), POD (poder), PV (puntos de vida), INT (inteligencia), DES (destreza), PM (puntos de magia), NM (nivel de magia).
+- **«Gaia»:** la escuela de magia de la naturaleza (自然系, "natural") se llama «Gaia», como en la versión de
+  PC Engine CD. Las escuelas de magia usan nombres cortos: Aire, Fuego, Tierra, Agua, Mente, Gaia y Vida.
 - **Formas cortas:** cada nombre tiene un espacio fijo en el disco, y algunos nombres de las listas usan una forma corta.
   En los combates, los estados usan cinco letras: CAÍDO, HECHZ (hechizado), PARAL (paralizado), PETRF (petrificado)
-  y SUEÑO.
+  y SUEÑO. En la ventana del grupo en combate, cuatro compañeros usan una forma corta: Sumero (Sumerogi),
+  Lara (Laraarcas), Zenos (Zenosbalf) y Arion (Arionora).
 - **Memoria del programa:** se reorganiza la memoria del programa de la introducción para dar espacio a la traducción
   y a los subtítulos, así como a las rutinas mejoradas.
 
