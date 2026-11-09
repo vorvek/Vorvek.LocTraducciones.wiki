@@ -124,10 +124,12 @@ PC Engine, con el parche 1.1:
 | 毒を癒す («curar el veneno») | Curar veneno | C. veneno | Gaia | 5 | Neutraliza el veneno del cuerpo. | Quita el veneno. |
 | マヒを癒す («curar la parálisis») | Curar parálisis | C. parál. | Gaia | 5 | Devuelve a la normalidad un cuerpo paralizado. | Quita la parálisis. |
 | 死者の蘇生 («resucitar a los muertos») | Resucitar | Resucitar | Gaia | 0 | Devuelve el alma de un muerto a su cuerpo. | Solo fuera de combate. Devuelve la vida a un compañero muerto y sus atributos a su valor normal. No le devuelve vida ni MP: hay que descansar. |
-| 体力を奪う («robar la fuerza vital») | Robar vida | R. vida | Vida | 10 | Debilita al enemigo. | Puede fallar según la resistencia del enemigo (en X68000 no falla nunca y además deja la vida máxima del objetivo en 4). Enemigo: su ataque y su puntería bajan a 1 hasta el final del combate. Compañero: sus atributos bajan a 1, y su vida y su magia, a 4 como máximo (Curar heridas los devuelve). |
+| 体力を奪う («robar la fuerza vital») | Robar vida | R. vida | Vida | 10 | Debilita al enemigo. | Enemigos: su ataque y su puntería bajan a 1 hasta el final del combate.<br/>Compañero: sus atributos bajan a 1, y su vida y su magia, a 4 como máximo (Curar heridas los devuelve). † |
 | 精神を乱す («trastornar la mente») | Aturdir | Aturdir | Vida | 10 | Trastorna la mente del enemigo y le quita poder mágico. | Quita MP: 3 + 0,5 × nivel. Un compañero que se queda sin MP cae desmayado. |
 | 不死性解除 («anular la inmortalidad») | Exorcismo | Exorcismo | Vida | 12 | Destruye a un enemigo de cuerpo inmortal. | Daño: 255 a los muertos vivientes. A los demás enemigos no les hace nada. |
 | 死霊を放つ («soltar a los espíritus de los muertos») | Ánimas | Ánimas | Vida | 9 | Invoca espíritus de muertos y los lanza al enemigo. | Puede matar al objetivo al instante. |
+
+† A pesar de lo poderoso que pueda parecer, el efecto está reducido con respecto a la versión de x68000, donde el conjuro no se puede resistir y deja la vida máxima de los enemigos a 4. Jefes incluidos.
 
 En las listas de las tiendas, «Curar parálisis» se ve como «Curar parál.».
 
