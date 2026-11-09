@@ -6,10 +6,10 @@ aventurero del pueblo de Solon, se enfrenta a los Caballeros de Diga y al libro 
 nombre al juego.
 
 - **Título en español:** *Death Bringer - El Caballero de la Oscuridad*
-- **Versión:** 1.0
+- **Versión:** 1.1
 - **Estado:** traducción completa y mejoras
 - **Requisito:** **System Card 3.0** (Super CD-ROM²). El parche requiere memoria extra.
-- **Descarga:** [Death-Bringer-PCE-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/releases/download/death-bringer-pce-v1.0/Death-Bringer-PCE-T-Es-v1.0.zip)
+- **Descarga:** [Death-Bringer-PCE-T-Es-v1.1.zip](https://github.com/vorvek/Vorvek.LocTraducciones/releases/download/death-bringer-pce-v1.1/Death-Bringer-PCE-T-Es-v1.1.zip)
 
 ![Subtítulos](images/deathbringer-pce-subtitulos.png)
 ![Diálogo](images/deathbringer-pce-dialogo.png)
@@ -40,6 +40,19 @@ algo más agradable de jugar:
 ![Menú de conversación](images/deathbringer-pce-menu.png)
 ![Tienda](images/deathbringer-pce-tienda.png)
 ![Pantalla de estado](images/deathbringer-pce-estado.png)
+
+## Cambios en la versión 1.1
+
+- **Todos los hechizos tienen efecto.** En el port de PC Engine, once hechizos solo mostraban su animación: Silencio,
+  Ocultar, Explosión, Égida, Luz solar, Nevada, Niebla, Serenar, Avivar, Robar vida y Exorcismo. Ahora funcionan
+  según el código de la versión de X68000. La tabla de hechizos de más abajo da los detalles.
+- **Nivel de las técnicas:** el juego leía mal su tabla de niveles, y cualquier técnica con algo de experiencia
+  contaba como nivel 15. Ahora las técnicas suben de nivel con el uso (tabla de la versión de X68000), así que el
+  principio del juego es más difícil.
+- **Resistencias a la magia:** la resistencia de los enemigos a un hechizo dependía del daño del hechizo y no de su
+  elemento. Ahora depende del elemento.
+- **Curar heridas** solo devolvía el primer atributo; ahora devuelve los cuatro.
+- **Sueño, Embrujo y Pánico** fallaban siempre al principio de un combate, antes del primer golpe. Ya no.
 
 ## Cómo aplicar el parche
 
@@ -72,16 +85,14 @@ algunas pantallas. Estas tablas dan las dos formas.
 La «Forma larga» es la de las tiendas de magia; la «Forma corta» es la de la página de magia y de las listas de
 combate. «Clase» y «MP» salen de los datos de cada hechizo en el disco. La columna «Manual» resume la
 descripción del manual japonés del juego. La columna «Código» dice qué hace el código de combate de esta versión de
-PC Engine:
+PC Engine, con el parche 1.1:
 
 - **Nivel:** el nivel del lanzador en la escuela del hechizo. El daño de un hechizo es «base + factor × nivel».
   Algunos enemigos resisten un tipo de daño o no lo sufren.
 - **Probabilidad:** los hechizos de daño y de estado pueden fallar.
-- **Dónde se usan:** en combate se pueden lanzar todos los hechizos aprendidos menos «Resucitar». Fuera de combate
-  solo se puede lanzar «Resucitar», desde el menú «Usar».
 - **MP:** si el lanzador no tiene MP suficientes, el hechizo sale igual y después el lanzador cae desmayado.
-- **Solo animación:** en el código de combate de esta versión, algunos hechizos solo muestran su animación y no
-  cambian nada en la partida.
+- **Juego original:** en el port de PC Engine sin parche, once hechizos solo mostraban su animación (ver
+  «Cambios en la versión 1.1»). El parche les da el efecto de la versión de X68000.
 - **Un segundo motor de combate:** el disco tiene otro código de combate con más mensajes de estado («magia
   sellada», «desaparece», «en la bruma», «se debilita», «vuelve en sí», «despierta»). Parece una versión anterior:
   llama a rutinas que ya no existen en el código del juego y nada lo carga, así que al parecer no se ejecuta nunca.
@@ -90,32 +101,32 @@ PC Engine:
 |---|---|---|---|---|---|---|
 | 雷撃 («golpe de rayo») | Rayo | Rayo | Aire | 12 | Lanza un rayo que derriba a los enemigos en fila. | Daño: 6 + 2 × nivel. |
 | 魔法の矢 («flecha mágica») | Dardo mágico | D. mágico | Aire | 7 | Crea flechas de viento y las lanza al enemigo. | Daño: 5 + 1,6 × nivel. |
-| 静寂 («silencio») | Silencio | Silencio | Aire | 8 | Hace callar al enemigo y sella su magia. | Solo animación. |
-| 姿を消す («hacer desaparecer la figura») | Ocultar | Ocultar | Aire | 6 | Funde el cuerpo con el aire y lo oculta. | Solo animación. |
-| 爆燃 («deflagración») | Explosión | Explosión | Fuego | 15 | Envuelve a muchos enemigos en una gran explosión. | Solo animación. No hace daño. |
+| 静寂 («silencio») | Silencio | Silencio | Aire | 8 | Hace callar al enemigo y sella su magia. | El objetivo no puede lanzar hechizos durante 4 + 0,5 × nivel turnos. |
+| 姿を消す («hacer desaparecer la figura») | Ocultar | Ocultar | Aire | 6 | Funde el cuerpo con el aire y lo oculta. | Los ataques físicos aciertan menos al objetivo (esquiva × 1,5) durante 4 + 0,5 × nivel turnos. |
+| 爆燃 («deflagración») | Explosión | Explosión | Fuego | 15 | Envuelve a muchos enemigos en una gran explosión. | Daño: 6 + 2 × nivel al objetivo y a los enemigos que están a una casilla de él. |
 | 火球 («bola de fuego») | Bola ígnea | B. ígnea | Fuego | 7 | Crea una energía ardiente y la lanza al enemigo. | Daño: 5 + 1,6 × nivel. |
-| 炎の盾 («escudo de llamas») | Égida | Égida | Fuego | 6 | Cubre de llamas al lanzador y mantiene lejos a los enemigos. | Solo animación. |
-| 太陽の光 («luz del sol») | Luz solar | Luz solar | Fuego | 8 | Con su luz deja sin vista a los seres que viven en la oscuridad. | Solo animación. |
+| 炎の盾 («escudo de llamas») | Égida | Égida | Fuego | 6 | Cubre de llamas al lanzador y mantiene lejos a los enemigos. | Daño: 5 + 1,8 × nivel a los enemigos que están junto al lanzador. |
+| 太陽の光 («luz del sol») | Luz solar | Luz solar | Fuego | 8 | Con su luz deja sin vista a los seres que viven en la oscuridad. | Todos los enemigos que fallan la tirada hacen la mitad de daño físico durante 4 + 0,5 × nivel turnos. |
 | 流星雨 («lluvia de meteoros») | Lluvia estelar | Ll.estel. | Tierra | 9 | Hace caer meteoros sobre el enemigo. | Daño: 5 + 1,8 × nivel. |
 | 石化 («petrificación») | Petrificar | Petrific. | Tierra | 9 | Convierte en piedra el cuerpo del enemigo. | Puede petrificar al objetivo. Petrificado, no actúa. |
 | 地縛 («atar a la tierra») | Atadura | Atadura | Tierra | 8 | Ata los pies del enemigo a la tierra. | Puede paralizar al objetivo. Paralizado, no actúa. |
 | 石化解除 («deshacer la petrificación») | Curar piedra | Despetrif | Tierra | 10 | Devuelve a su estado normal un cuerpo petrificado. | Quita la petrificación. |
-| 吹雪 («ventisca») | Nevada | Nevada | Agua | 15 | Levanta una ventisca que congela a los enemigos. | Solo animación. No hace daño. |
+| 吹雪 («ventisca») | Nevada | Nevada | Agua | 15 | Levanta una ventisca que congela a los enemigos. | Daño: 6 + 2 × nivel al objetivo y a los enemigos que están a una casilla de él. |
 | 氷の剣 («espada de hielo») | Hoja de hielo | H. hielo | Agua | 7 | Crea una espada de hielo y la lanza al enemigo. | Daño: 5 + 1,6 × nivel. |
 | 睡眠誘発 («provocar el sueño») | Sueño | Sueño | Agua | 8 | Hace caer el relente de la noche y duerme a los enemigos. | Puede dormir al objetivo. Dormido, no actúa. |
-| 招霧 («llamar a la niebla») | Niebla | Niebla | Agua | 7 | Llama a la niebla, que llena de miedo a los enemigos. | Solo animación. |
+| 招霧 («llamar a la niebla») | Niebla | Niebla | Agua | 7 | Llama a la niebla, que llena de miedo a los enemigos. | Todos los enemigos que fallan la tirada aciertan la mitad con sus ataques físicos hasta el final del combate. (En X68000 se defienden o huyen; el combate de PC Engine no tiene esas acciones.) |
 | 魅了 («encantar») | Embrujo | Embrujo | Mente | 8 | Calma el espíritu del enemigo y le quita las ganas de luchar. | Puede embrujar al objetivo. Embrujado, no elige qué hace. |
 | 恐慌誘発 («provocar el pánico») | Pánico | Pánico | Mente | 8 | Enloquece al enemigo y le quita el juicio. | Puede aterrorizar al objetivo. Aterrado, no elige qué hace. |
-| 精神を癒す («curar la mente») | Serenar | Serenar | Mente | 5 | Devuelve a la normalidad una mente hechizada. | Solo animación. |
-| 覚醒 («despertar») | Avivar | Avivar | Mente | 3 | Despierta una mente dormida. | Solo animación. |
+| 精神を癒す («curar la mente») | Serenar | Serenar | Mente | 5 | Devuelve a la normalidad una mente hechizada. | Quita el embrujo y el pánico. |
+| 覚醒 («despertar») | Avivar | Avivar | Mente | 3 | Despierta una mente dormida. | Despierta al objetivo. |
 | 疲れを癒す («curar el cansancio») | Curar fatiga | C. fatiga | Gaia | 5 | Elimina el cansancio acumulado en el cuerpo. | Recupera una cuarta parte de la vida máxima, sin pasar del máximo. |
-| 傷を癒す («curar las heridas») | Curar heridas | C. herid. | Gaia | 7 | Devuelve la fuerza que las heridas quitaron. | Devuelve la STR a su valor normal. No recupera vida. |
+| 傷を癒す («curar las heridas») | Curar heridas | C. herid. | Gaia | 7 | Devuelve la fuerza que las heridas quitaron. | Devuelve los cuatro atributos a su valor normal. No recupera vida. |
 | 毒を癒す («curar el veneno») | Curar veneno | C. veneno | Gaia | 5 | Neutraliza el veneno del cuerpo. | Quita el veneno. |
 | マヒを癒す («curar la parálisis») | Curar parálisis | C. parál. | Gaia | 5 | Devuelve a la normalidad un cuerpo paralizado. | Quita la parálisis. |
 | 死者の蘇生 («resucitar a los muertos») | Resucitar | Resucitar | Gaia | 0 | Devuelve el alma de un muerto a su cuerpo. | Solo fuera de combate. Devuelve la vida a un compañero muerto y sus atributos a su valor normal. No le devuelve vida ni MP: hay que descansar. |
-| 体力を奪う («robar la fuerza vital») | Robar vida | R. vida | Vida | 10 | Debilita al enemigo. | Solo animación. |
+| 体力を奪う («robar la fuerza vital») | Robar vida | R. vida | Vida | 10 | Debilita al enemigo. | Enemigo: su ataque y su puntería bajan a 1 hasta el final del combate. Compañero: sus atributos bajan a 1, y su vida y su magia, a 4 como máximo (Curar heridas los devuelve). |
 | 精神を乱す («trastornar la mente») | Aturdir | Aturdir | Vida | 10 | Trastorna la mente del enemigo y le quita poder mágico. | Quita MP: 3 + 0,5 × nivel. Un compañero que se queda sin MP cae desmayado. |
-| 不死性解除 («anular la inmortalidad») | Exorcismo | Exorcismo | Vida | 12 | Destruye a un enemigo de cuerpo inmortal. | Solo animación. |
+| 不死性解除 («anular la inmortalidad») | Exorcismo | Exorcismo | Vida | 12 | Destruye a un enemigo de cuerpo inmortal. | Daño: 255 a los muertos vivientes. A los demás enemigos no les hace nada. |
 | 死霊を放つ («soltar a los espíritus de los muertos») | Ánimas | Ánimas | Vida | 9 | Invoca espíritus de muertos y los lanza al enemigo. | Puede matar al objetivo al instante. |
 
 En las listas de las tiendas, «Curar parálisis» se ve como «Curar parál.».
