@@ -28,6 +28,8 @@ español desde el japonés.
 ![Presentación](images/sweethome-presentacion.png)
 ![Diálogo](images/sweethome-dialogo.png)
 ![Menús](images/sweethome-menus.png)
+![Combate](images/sweethome-combate.png)
+![Primer plano](images/sweethome-primer-plano.png)
 ![Final](images/sweethome-final.png)
 
 ## Cambios en la versión 1.1
