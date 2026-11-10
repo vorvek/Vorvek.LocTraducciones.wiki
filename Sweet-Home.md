@@ -6,9 +6,9 @@ casa no los deja salir. Cada uno de los cinco personajes lleva una herramienta p
 definitivos y el final cambia según cuántos sobreviven. El juego solo salió en Japón; este parche lo traduce al
 español desde el japonés.
 
-- **Versión:** 1.0
+- **Versión:** 1.1
 - **Estado:** traducción completa
-- **Descarga:** [Sweet-Home-NES-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/sweet-home-nes/Sweet-Home-NES-T-Es-v1.0.zip)
+- **Descarga:** [Sweet-Home-NES-T-Es-v1.1.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/sweet-home-nes/Sweet-Home-NES-T-Es-v1.1.zip)
 
 ![Pantalla de título](images/sweethome-titulo.png)
 
@@ -28,8 +28,20 @@ español desde el japonés.
 ![Presentación](images/sweethome-presentacion.png)
 ![Diálogo](images/sweethome-dialogo.png)
 ![Menús](images/sweethome-menus.png)
-![Combate](images/sweethome-combate.png)
 ![Final](images/sweethome-final.png)
+
+## Cambios en la versión 1.1
+
+- **Murciélagos y gusanos en plural:** son muchos, así que se lo merecen. Los fuegos fatuos se quedan en singular.
+- **Tres objetos cambian de nombre:**
+  - «Esp. Madera» pasa a ser «Porra»: el sprite no es una espada, a pesar de que el juego original lo llama "Bokken"
+  (las espadas de madera de Kendo).
+  - «Hacha grande» (el objeto, no un arma) pasa a ser «Hacha de leñador» (H.LEÑADOR en los menús): es la que corta
+    la leña que cierra el paso en el lago.
+  - «Ropa del difunto» pasa a ser «Vestido de Mamiya» (VESTIDO en los menús).
+- **Sí / No en los primeros planos:** en las preguntas del ataúd, el agua, la lanza y el cordel de la máquina, las
+  respuestas salen en la línea del cursor. Antes salían una línea más arriba.
+- **Espacio que faltaba** tras el nombre del personaje en «… sufre parálisis» y en «… recibe N de daño».
 
 ## Cómo aplicar el parche
 
@@ -46,14 +58,12 @@ Si tu archivo tiene otra cabecera de 16 bytes, quítala y usa el parche sin cabe
 1. Aplica el parche que corresponda con xdelta UI, Delta Patcher,
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o
    `xdelta3 -d -s original.nes parche.xdelta nuevo.nes`.
-2. El resultado mide 524.304 bytes (CRC32 `d434736d`).
+2. El resultado mide 524.304 bytes (CRC32 `08706fa2`).
 
 El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 
 ## Notas
 
-- Los textos escritos (notas, cartas, papeles en la pared y frases escritas con sangre) van entre comillas. La
-  frase que dice el personaje al encontrarlos queda fuera.
 - En los primeros planos y en los combates, las ventanas de objetos son estrechas y usan nombres cortos (BOTIQ.,
   TÓNICO...). En los demás menús los nombres salen completos.
 - Taguchi usa una combinación de dos letras (HI) en un único espacio para caber en los seis espacios del nombre.
