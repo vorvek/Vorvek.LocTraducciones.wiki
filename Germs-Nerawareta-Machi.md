@@ -6,9 +6,9 @@ una noche de trabajo en la oficina, empiezan los incidentes: la gente de la ciud
 por qué.
 
 - **Título en español:** *Germs: La ciudad señalada*
-- **Versión:** 1.0
+- **Versión:** 1.1
 - **Estado:** traducción completa
-- **Descarga:** [Germs-Nerawareta-Machi-PS1-T-Es-v1.0.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/germs-nerawareta-machi-ps1/Germs-Nerawareta-Machi-PS1-T-Es-v1.0.zip)
+- **Descarga:** [Germs-Nerawareta-Machi-PS1-T-Es-v1.1.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/germs-nerawareta-machi-ps1/Germs-Nerawareta-Machi-PS1-T-Es-v1.1.zip)
 
 ![Pantalla de título](images/germs-titulo.png)
 
@@ -32,6 +32,13 @@ por qué.
 ![El ayudante](images/germs-ayudante.png)
 ![El ordenador](images/germs-ordenador.png)
 ![Correo](images/germs-correo.png)
+
+## Cambios en la versión 1.1
+
+- **Navegador del coche:** el texto de ayuda para elegir el destino en el mapa sale en español. En la versión 1.0
+  salía en japonés.
+- **Cama:** el mensaje que sale al acostarse también está en español.
+- **Casa de Fujita:** «Casa del amigo Fujita» pasa a ser «Casa de tu amigo Fujita».
 
 ## Cómo aplicar el parche
 
