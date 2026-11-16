@@ -7,9 +7,9 @@ una narración cuenta lo que pasa. El juego solo salió en Japón; este parche l
 japonés, con los nombres del doblaje español de la serie de 1983-1986.
 
 - **Título en español:** *Campeones - Oliver y Benji - Supergoleador*
-- **Versión:** 1.4
+- **Versión:** 1.5
 - **Estado:** localización completa
-- **Descarga:** [Captain-Tsubasa-II-NES-T-Es-v1.4.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/captain-tsubasa-ii-super-striker-nes/Captain-Tsubasa-II-NES-T-Es-v1.4.zip)
+- **Descarga:** [Captain-Tsubasa-II-NES-T-Es-v1.5.zip](https://github.com/vorvek/Vorvek.LocTraducciones/raw/main/captain-tsubasa-ii-super-striker-nes/Captain-Tsubasa-II-NES-T-Es-v1.5.zip)
 
 ![Pantalla de título](images/tsubasa2-titulo.png)
 
@@ -24,6 +24,7 @@ japonés, con los nombres del doblaje español de la serie de 1983-1986.
 - **Título** con el logotipo de la serie *Campeones: Oliver y Benji* y el subtítulo *Supergoleador*, también en
   su versión pequeña de la presentación de los partidos.
 - **Menús y fichas** con palabras completas: Control, Despeje, Disputa, Regate, Segada, Bloqueo...
+- **Lista de lanzadores** de faltas, córneres y penaltis en dos columnas, con los nombres completos.
 - **Fuente** nueva con minúsculas y acentos en el sitio de los kanas. Algunos nombres largos usan combinaciones
   de dos letras más estrechas en un único espacio para caber.
 - **Contraseña** con letras, números y signos que no se confunden entre sí.
@@ -51,7 +52,7 @@ Si tu archivo tiene otra cabecera de 16 bytes, quítala y usa el parche sin cabe
 1. Aplica el parche que corresponda con xdelta UI, Delta Patcher,
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o
    `xdelta3 -d -s original.nes parche.xdelta nuevo.nes`.
-2. El resultado mide 655.376 bytes (CRC32 `7c754f08`).
+2. El resultado mide 655.376 bytes (CRC32 `0d3d2d42`).
 
 El archivo `LEEME.txt` del .zip tiene las instrucciones completas.
 
