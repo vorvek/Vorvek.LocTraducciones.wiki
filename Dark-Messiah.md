@@ -62,7 +62,6 @@ instrucciones completas y las sumas de control.
 
 - **Título:** el juego japonés se llama *Dark Messiah* y el lanzamiento europeo, *Hellnight*. Para la traducción se
   decidió combinar ambos en «HELLNIGHT - Mesías Oscuro».
-- **Términos:** 東京メッシュ es «la Malla de Tokio»; 「都市」, «la Ciudad»; 融合体, «el Fusionado».
 
 ## Créditos
 
